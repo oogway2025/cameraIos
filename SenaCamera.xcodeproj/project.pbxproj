@@ -1,0 +1,2321 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		430F59452E10C4480035F76F /* SelectionViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 430F59442E10C43E0035F76F /* SelectionViewController.swift */; };
+		430F59472E10C63F0035F76F /* SelectionCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 430F59462E10C63D0035F76F /* SelectionCell.swift */; };
+		430F594C2E10D12F0035F76F /* ClearCacheViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 430F594B2E10D12E0035F76F /* ClearCacheViewController.swift */; };
+		430F594E2E10D8710035F76F /* CommonOnBtnPopupViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 430F594D2E10D84B0035F76F /* CommonOnBtnPopupViewController.swift */; };
+		430F59512E10E57C0035F76F /* HelpGuideViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 430F59502E10E57C0035F76F /* HelpGuideViewController.swift */; };
+		430F59542E1218EA0035F76F /* DeviceSettingsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 430F59532E1218EA0035F76F /* DeviceSettingsViewController.swift */; };
+		430F59572E12248C0035F76F /* PreferenceViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 430F59562E12248C0035F76F /* PreferenceViewController.swift */; };
+		430F595C2E12BACB0035F76F /* WiFiViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 430F595B2E12BACB0035F76F /* WiFiViewController.swift */; };
+		430F59612E12BB260035F76F /* DeviceInfoViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 430F59602E12BB260035F76F /* DeviceInfoViewController.swift */; };
+		430F59642E12BB560035F76F /* SDCardViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 430F59632E12BB560035F76F /* SDCardViewController.swift */; };
+		430F59662E1372E00035F76F /* PDFViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 430F59652E1372E00035F76F /* PDFViewController.swift */; };
+		430F596F2E1CC29F0035F76F /* SplashViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 430F596E2E1CC29D0035F76F /* SplashViewController.swift */; };
+		430F59722E1CCA550035F76F /* Splash2ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 430F59712E1CCA550035F76F /* Splash2ViewController.swift */; };
+		430F59742E1CFF640035F76F /* PrivacyViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 430F59732E1CFF640035F76F /* PrivacyViewController.swift */; };
+		430F59762E1D00250035F76F /* AllowAppViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 430F59752E1D00250035F76F /* AllowAppViewController.swift */; };
+		4325009E2DDD5AE6003AF58C /* PreviewViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4325009C2DDD5AE6003AF58C /* PreviewViewController.swift */; };
+		432906AB2DABC9F200BD9C69 /* PCMDataPlayer.mm in Sources */ = {isa = PBXBuildFile; fileRef = 432906AA2DABC9F200BD9C69 /* PCMDataPlayer.mm */; };
+		432A1CA72E32319200431DBF /* ForgotPasswordViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 432A1CA62E32319200431DBF /* ForgotPasswordViewController.swift */; };
+		432A1CA92E3263B400431DBF /* ChangePasswordViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 432A1CA82E3263B400431DBF /* ChangePasswordViewController.swift */; };
+		432A1CAB2E330E3F00431DBF /* EditDeviceNameViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 432A1CAA2E330E3F00431DBF /* EditDeviceNameViewController.swift */; };
+		432A1CAD2E331A3800431DBF /* HowToConnect1ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 432A1CAC2E331A3800431DBF /* HowToConnect1ViewController.swift */; };
+		432A1CAF2E3332B800431DBF /* MainTopBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 432A1CAE2E3332AF00431DBF /* MainTopBar.swift */; };
+		432A1CB12E35C93400431DBF /* HowToConnect2ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 432A1CB02E35C93400431DBF /* HowToConnect2ViewController.swift */; };
+		432A1CB92E38F39D00431DBF /* ConnectedPopupViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 432A1CB82E38F39D00431DBF /* ConnectedPopupViewController.swift */; };
+		432A1CBB2E39069700431DBF /* NetworkMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 432A1CBA2E39069500431DBF /* NetworkMonitor.swift */; };
+		432A1CBE2E39143700431DBF /* DeviceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 432A1CBD2E39143500431DBF /* DeviceManager.swift */; };
+		432A1CC02E39A33E00431DBF /* TooltipView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 432A1CBF2E39A33D00431DBF /* TooltipView.swift */; };
+		432A1CC22E3A193B00431DBF /* LoadingBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 432A1CC12E3A193900431DBF /* LoadingBarView.swift */; };
+		432BEB2A2E03973E00CF21D9 /* BluetoothManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 432BEB292E03973B00CF21D9 /* BluetoothManager.swift */; };
+		432BEB2C2E039B7400CF21D9 /* DeviceCommandManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 432BEB2B2E039B7300CF21D9 /* DeviceCommandManager.swift */; };
+		432BEB2E2E04E79000CF21D9 /* FirmwareUpdatePopupViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 432BEB2D2E04E79000CF21D9 /* FirmwareUpdatePopupViewController.swift */; };
+		433330482E0CD8A600C8FB44 /* FirmwareUpdateViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 433330472E0CD8A600C8FB44 /* FirmwareUpdateViewController.swift */; };
+		433E33DE2D7840A800D54818 /* WifiCamSDKEventListener.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 433E33DD2D7840A800D54818 /* WifiCamSDKEventListener.cpp */; };
+		433E33E12D78682E00D54818 /* Tool.m in Sources */ = {isa = PBXBuildFile; fileRef = 433E33E02D78682E00D54818 /* Tool.m */; };
+		433E33E42D78C83A00D54818 /* SettingsWrapper.mm in Sources */ = {isa = PBXBuildFile; fileRef = 433E33E32D78C83A00D54818 /* SettingsWrapper.mm */; };
+		433E33E92D7996C300D54818 /* MediaWrapper.mm in Sources */ = {isa = PBXBuildFile; fileRef = 433E33E82D7996C300D54818 /* MediaWrapper.mm */; };
+		433E33EE2D79EB4700D54818 /* SKPhotoBrowser in Frameworks */ = {isa = PBXBuildFile; productRef = 433E33ED2D79EB4700D54818 /* SKPhotoBrowser */; };
+		433E33F12D7AE4AD00D54818 /* ICatchFilesListViewModel.m in Sources */ = {isa = PBXBuildFile; fileRef = 433E33F02D7AE4AD00D54818 /* ICatchFilesListViewModel.m */; };
+		433E33FA2D7AE51C00D54818 /* ICatchFileFilter.m in Sources */ = {isa = PBXBuildFile; fileRef = 433E33F92D7AE51C00D54818 /* ICatchFileFilter.m */; };
+		433E33FB2D7AE51C00D54818 /* ICatchFileGroup.m in Sources */ = {isa = PBXBuildFile; fileRef = 433E33F72D7AE51C00D54818 /* ICatchFileGroup.m */; };
+		433E33FC2D7AE51C00D54818 /* ICatchFileInfo.m in Sources */ = {isa = PBXBuildFile; fileRef = 433E33F52D7AE51C00D54818 /* ICatchFileInfo.m */; };
+		433E33FD2D7AE51C00D54818 /* ICatchFileTable.m in Sources */ = {isa = PBXBuildFile; fileRef = 433E33F32D7AE51C00D54818 /* ICatchFileTable.m */; };
+		434F73E42D7EDB4900221257 /* SKPhotoBrowser in Frameworks */ = {isa = PBXBuildFile; productRef = 434F73E32D7EDB4900221257 /* SKPhotoBrowser */; };
+		434F73E82D7EDC8800221257 /* SKPhotoBrowser in Frameworks */ = {isa = PBXBuildFile; productRef = 434F73E72D7EDC8800221257 /* SKPhotoBrowser */; };
+		4351059D2E0A3BC30000A6F6 /* SettingsItemCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4351059C2E0A3BC10000A6F6 /* SettingsItemCell.swift */; };
+		4361ABC72D4E277F00045CE9 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4361ABC62D4E277F00045CE9 /* AppDelegate.swift */; };
+		4361ABC92D4E277F00045CE9 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4361ABC82D4E277F00045CE9 /* SceneDelegate.swift */; };
+		4361ABCB2D4E277F00045CE9 /* HomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4361ABCA2D4E277F00045CE9 /* HomeViewController.swift */; };
+		4361ABCE2D4E277F00045CE9 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 4361ABCC2D4E277F00045CE9 /* Main.storyboard */; };
+		4361ABD02D4E278100045CE9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4361ABCF2D4E278100045CE9 /* Assets.xcassets */; };
+		4361ABD32D4E278100045CE9 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 4361ABD12D4E278100045CE9 /* LaunchScreen.storyboard */; };
+		4361ABDE2D4E278200045CE9 /* SenaCameraTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4361ABDD2D4E278200045CE9 /* SenaCameraTests.swift */; };
+		4361ABE82D4E278200045CE9 /* SenaCameraUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4361ABE72D4E278200045CE9 /* SenaCameraUITests.swift */; };
+		4361ABEA2D4E278200045CE9 /* SenaCameraUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4361ABE92D4E278200045CE9 /* SenaCameraUITestsLaunchTests.swift */; };
+		4361ACF72D4E527300045CE9 /* libavutil.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 4361AC752D4E527300045CE9 /* libavutil.a */; };
+		4361ACF82D4E527300045CE9 /* libavfilter.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 4361AC762D4E527300045CE9 /* libavfilter.a */; };
+		4361ACF92D4E527300045CE9 /* libavcodec.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 4361AC772D4E527300045CE9 /* libavcodec.a */; };
+		4361ACFA2D4E527300045CE9 /* libavformat.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 4361AC782D4E527300045CE9 /* libavformat.a */; };
+		4361ACFB2D4E527300045CE9 /* libavdevice.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 4361AC792D4E527300045CE9 /* libavdevice.a */; };
+		4361ACFC2D4E527300045CE9 /* libswresample.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 4361AC7A2D4E527300045CE9 /* libswresample.a */; };
+		4361ACFD2D4E527300045CE9 /* libswscale.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 4361AC7B2D4E527300045CE9 /* libswscale.a */; };
+		4361ACFE2D4E527300045CE9 /* libpanorama_vr_iPhoneOS.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 4361ACAF2D4E527300045CE9 /* libpanorama_vr_iPhoneOS.a */; };
+		4361ACFF2D4E527300045CE9 /* libreliant_iPhoneOS.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 4361ACD02D4E527300045CE9 /* libreliant_iPhoneOS.a */; };
+		4361AD002D4E527300045CE9 /* libcontrol_iPhoneOS.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 4361ACF62D4E527300045CE9 /* libcontrol_iPhoneOS.a */; };
+		4361AD1E2D55A2C200045CE9 /* SDKBridge.m in Sources */ = {isa = PBXBuildFile; fileRef = 4361AD1D2D55A2C200045CE9 /* SDKBridge.m */; };
+		4361AD232D5CA99400045CE9 /* SDKBridgeWrapper.mm in Sources */ = {isa = PBXBuildFile; fileRef = 4361AD222D5CA99400045CE9 /* SDKBridgeWrapper.mm */; };
+		4361AD372D5D161E00045CE9 /* WifiCamControl.m in Sources */ = {isa = PBXBuildFile; fileRef = 4361AD362D5D161E00045CE9 /* WifiCamControl.m */; };
+		4361AD492D5D16B700045CE9 /* WifiCamCamera.m in Sources */ = {isa = PBXBuildFile; fileRef = 4361AD472D5D16B700045CE9 /* WifiCamCamera.m */; };
+		4361AD4C2D5D179E00045CE9 /* WifiCamManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 4361AD4A2D5D179E00045CE9 /* WifiCamManager.m */; };
+		4361AD4F2D5D186500045CE9 /* WifiCam.m in Sources */ = {isa = PBXBuildFile; fileRef = 4361AD4D2D5D186400045CE9 /* WifiCam.m */; };
+		4361AD522D5D19E400045CE9 /* WifiCamPhotoGallery.m in Sources */ = {isa = PBXBuildFile; fileRef = 4361AD512D5D19E400045CE9 /* WifiCamPhotoGallery.m */; };
+		4361AD552D5D1A6D00045CE9 /* WifiCamFileTable.m in Sources */ = {isa = PBXBuildFile; fileRef = 4361AD532D5D1A6D00045CE9 /* WifiCamFileTable.m */; };
+		4361AD582D5D1BA700045CE9 /* WifiCamControlCenter.m in Sources */ = {isa = PBXBuildFile; fileRef = 4361AD572D5D1BA700045CE9 /* WifiCamControlCenter.m */; };
+		4361AD5B2D5D1BE000045CE9 /* WifiCamCommonControl.m in Sources */ = {isa = PBXBuildFile; fileRef = 4361AD5A2D5D1BE000045CE9 /* WifiCamCommonControl.m */; };
+		4361AD5E2D5D1DF100045CE9 /* WifiCamObserver.m in Sources */ = {isa = PBXBuildFile; fileRef = 4361AD5D2D5D1DF000045CE9 /* WifiCamObserver.m */; };
+		4361AD672D5D201000045CE9 /* WifiCamActionControl.m in Sources */ = {isa = PBXBuildFile; fileRef = 4361AD602D5D200F00045CE9 /* WifiCamActionControl.m */; };
+		4361AD682D5D201000045CE9 /* WifiCamPlaybackControl.m in Sources */ = {isa = PBXBuildFile; fileRef = 4361AD612D5D200F00045CE9 /* WifiCamPlaybackControl.m */; };
+		4361AD692D5D201000045CE9 /* WifiCamFileControl.m in Sources */ = {isa = PBXBuildFile; fileRef = 4361AD622D5D200F00045CE9 /* WifiCamFileControl.m */; };
+		4361AD6A2D5D201000045CE9 /* WifiCamPropertyControl.m in Sources */ = {isa = PBXBuildFile; fileRef = 4361AD642D5D200F00045CE9 /* WifiCamPropertyControl.m */; };
+		4361AD6D2D5D208500045CE9 /* WifiCamCollectionViewSelectedCellTable.m in Sources */ = {isa = PBXBuildFile; fileRef = 4361AD6C2D5D208500045CE9 /* WifiCamCollectionViewSelectedCellTable.m */; };
+		4361AD702D5D256F00045CE9 /* WifiCamAlertTable.m in Sources */ = {isa = PBXBuildFile; fileRef = 4361AD6F2D5D256F00045CE9 /* WifiCamAlertTable.m */; };
+		4361AD732D5D25A300045CE9 /* WifiCamAVData.m in Sources */ = {isa = PBXBuildFile; fileRef = 4361AD712D5D25A300045CE9 /* WifiCamAVData.m */; };
+		4361AD762D5D270B00045CE9 /* PanCamSDK.m in Sources */ = {isa = PBXBuildFile; fileRef = 4361AD752D5D270B00045CE9 /* PanCamSDK.m */; };
+		4361AD7A2D5D276200045CE9 /* StreamObserver.m in Sources */ = {isa = PBXBuildFile; fileRef = 4361AD782D5D276200045CE9 /* StreamObserver.m */; };
+		4361AD7D2D5D280A00045CE9 /* CRawImageUtil.m in Sources */ = {isa = PBXBuildFile; fileRef = 4361AD7C2D5D280A00045CE9 /* CRawImageUtil.m */; };
+		4361AD802D5D284D00045CE9 /* H264StreamParameter.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 4361AD7E2D5D284D00045CE9 /* H264StreamParameter.cpp */; };
+		4361AD832D5D2EC300045CE9 /* WifiCamStaticData.m in Sources */ = {isa = PBXBuildFile; fileRef = 4361AD822D5D2EC200045CE9 /* WifiCamStaticData.m */; };
+		4361AD882D5D39B600045CE9 /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4361AD872D5D39B600045CE9 /* AVFoundation.framework */; };
+		4361AD8A2D5D39BF00045CE9 /* AudioToolbox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4361AD892D5D39BE00045CE9 /* AudioToolbox.framework */; };
+		4361AD8C2D5D3A2900045CE9 /* VideoToolbox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4361AD8B2D5D3A2900045CE9 /* VideoToolbox.framework */; };
+		4361AD8E2D5D3A3500045CE9 /* CoreMedia.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4361AD8D2D5D3A3500045CE9 /* CoreMedia.framework */; };
+		4361AD902D5D3A4000045CE9 /* CoreVideo.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4361AD8F2D5D3A4000045CE9 /* CoreVideo.framework */; };
+		4361AD922D5D3A4C00045CE9 /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4361AD912D5D3A4C00045CE9 /* CoreGraphics.framework */; };
+		4361AD942D5D3A8900045CE9 /* libbz2.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 4361AD932D5D3A8900045CE9 /* libbz2.tbd */; };
+		4361AD962D5D803A00045CE9 /* libz.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 4361AD952D5D803A00045CE9 /* libz.tbd */; };
+		4361AD982D5D80F600045CE9 /* libiconv.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 4361AD972D5D80F600045CE9 /* libiconv.tbd */; };
+		4361AD9A2D5D813200045CE9 /* Photos.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4361AD992D5D813100045CE9 /* Photos.framework */; };
+		4361AD9D2D5E27F300045CE9 /* ControlWrapper.mm in Sources */ = {isa = PBXBuildFile; fileRef = 4361AD9C2D5E27F300045CE9 /* ControlWrapper.mm */; };
+		4361ADA02D5E357D00045CE9 /* StreamSDKEventListener.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 4361AD9F2D5E357D00045CE9 /* StreamSDKEventListener.cpp */; };
+		4361ADA32D5E35AB00045CE9 /* WifiCamEvent.m in Sources */ = {isa = PBXBuildFile; fileRef = 4361ADA12D5E35AB00045CE9 /* WifiCamEvent.m */; };
+		436AC55F2DE7406B009462ED /* SavingPopupViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 436AC55E2DE7406B009462ED /* SavingPopupViewController.swift */; };
+		436AC5612DE757DA009462ED /* DeletingPopupViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 436AC5602DE757DA009462ED /* DeletingPopupViewController.swift */; };
+		436AC5642DE93745009462ED /* AgreeConfirmPopupViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 436AC5632DE93745009462ED /* AgreeConfirmPopupViewController.swift */; };
+		436AC5672DF080E8009462ED /* Capture_Shutter.WAV in Resources */ = {isa = PBXBuildFile; fileRef = 436AC5662DF080E8009462ED /* Capture_Shutter.WAV */; };
+		436AC5692DF13C0B009462ED /* LocalMediaWrapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 436AC5682DF13C0B009462ED /* LocalMediaWrapper.swift */; };
+		436AC56C2DF1D5A6009462ED /* PlayViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 436AC56A2DF1D5A6009462ED /* PlayViewController.swift */; };
+		436AC56E2DF469DD009462ED /* PCMDataPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 436AC56D2DF469DD009462ED /* PCMDataPlayer.swift */; };
+		436AC5702DF675B4009462ED /* FirmwareManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 436AC56F2DF675B1009462ED /* FirmwareManager.swift */; };
+		437958072DDF090500A7ADD3 /* SubModeCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 437958062DDF090400A7ADD3 /* SubModeCell.swift */; };
+		437958092DDF094300A7ADD3 /* CenterSnapFlowLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 437958082DDF094200A7ADD3 /* CenterSnapFlowLayout.swift */; };
+		4379580B2DDF57E400A7ADD3 /* Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4379580A2DDF57D800A7ADD3 /* Extension.swift */; };
+		4379580E2DE05BAB00A7ADD3 /* MediaViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4379580C2DE05BAB00A7ADD3 /* MediaViewController.swift */; };
+		437958102DE6A04500A7ADD3 /* MediaItemCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4379580F2DE6A04300A7ADD3 /* MediaItemCell.swift */; };
+		437958122DE6A0AE00A7ADD3 /* MediaSectionCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 437958112DE6A0AC00A7ADD3 /* MediaSectionCell.swift */; };
+		43912B7A2DDD6875008C5373 /* Utility.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43912B792DDD6870008C5373 /* Utility.swift */; };
+		439592ED2E1DF45D0084EEE8 /* ConnectingViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 439592EC2E1DF45D0084EEE8 /* ConnectingViewController.swift */; };
+		439592F02E1E08690084EEE8 /* AppButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 439592EF2E1E08630084EEE8 /* AppButton.swift */; };
+		439592F22E1E0EAA0084EEE8 /* SearchingDeviceViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 439592F12E1E0EAA0084EEE8 /* SearchingDeviceViewController.swift */; };
+		43965BC42DD484CB00E53998 /* Pretendard-ExtraLight.otf in Resources */ = {isa = PBXBuildFile; fileRef = 43965BBE2DD484CB00E53998 /* Pretendard-ExtraLight.otf */; };
+		43965BC52DD484CB00E53998 /* Pretendard-ExtraBold.otf in Resources */ = {isa = PBXBuildFile; fileRef = 43965BBD2DD484CB00E53998 /* Pretendard-ExtraBold.otf */; };
+		43965BC62DD484CB00E53998 /* Pretendard-Medium.otf in Resources */ = {isa = PBXBuildFile; fileRef = 43965BC02DD484CB00E53998 /* Pretendard-Medium.otf */; };
+		43965BC72DD484CB00E53998 /* Pretendard-Bold.otf in Resources */ = {isa = PBXBuildFile; fileRef = 43965BBC2DD484CB00E53998 /* Pretendard-Bold.otf */; };
+		43965BC82DD484CB00E53998 /* Pretendard-SemiBold.otf in Resources */ = {isa = PBXBuildFile; fileRef = 43965BC22DD484CB00E53998 /* Pretendard-SemiBold.otf */; };
+		43965BC92DD484CB00E53998 /* Pretendard-Black.otf in Resources */ = {isa = PBXBuildFile; fileRef = 43965BBB2DD484CB00E53998 /* Pretendard-Black.otf */; };
+		43965BCA2DD484CB00E53998 /* Pretendard-Thin.otf in Resources */ = {isa = PBXBuildFile; fileRef = 43965BC32DD484CB00E53998 /* Pretendard-Thin.otf */; };
+		43965BCB2DD484CB00E53998 /* Pretendard-Regular.otf in Resources */ = {isa = PBXBuildFile; fileRef = 43965BC12DD484CB00E53998 /* Pretendard-Regular.otf */; };
+		43965BCC2DD484CB00E53998 /* Pretendard-Light.otf in Resources */ = {isa = PBXBuildFile; fileRef = 43965BBF2DD484CB00E53998 /* Pretendard-Light.otf */; };
+		43965BCF2DD4863200E53998 /* Fonts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43965BCE2DD4862E00E53998 /* Fonts.swift */; };
+		439A2CF22E29E46F00C5B7EE /* DeviceCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 439A2CF12E29E46E00C5B7EE /* DeviceCell.swift */; };
+		439A2CF42E29EE6200C5B7EE /* ConnectingPopupViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 439A2CF32E29EE6200C5B7EE /* ConnectingPopupViewController.swift */; };
+		439A2CF72E29F40800C5B7EE /* ConnectionResultPopupViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 439A2CF62E29F40800C5B7EE /* ConnectionResultPopupViewController.swift */; };
+		439A2CF92E30DFD300C5B7EE /* SetDeviceViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 439A2CF82E30DFD300C5B7EE /* SetDeviceViewController.swift */; };
+		439A2CFB2E31C41900C5B7EE /* SetPasswordViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 439A2CFA2E31C41900C5B7EE /* SetPasswordViewController.swift */; };
+		439A2CFD2E31DF3300C5B7EE /* CheckPasswordPopupViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 439A2CFC2E31DF3300C5B7EE /* CheckPasswordPopupViewController.swift */; };
+		439A2D032E31E32C00C5B7EE /* PasswordTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 439A2D022E31E32800C5B7EE /* PasswordTextField.swift */; };
+		439F0EC62DFAF8D100253C37 /* md5.c in Sources */ = {isa = PBXBuildFile; fileRef = 439F0EC52DFAF8D100253C37 /* md5.c */; };
+		439F0ECB2DFB0ACA00253C37 /* FirmwareSplitter.m in Sources */ = {isa = PBXBuildFile; fileRef = 439F0ECA2DFB0AC600253C37 /* FirmwareSplitter.m */; };
+		43ABE1D32DD56E6C0087DB3A /* DefaultDeviceCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43ABE1D22DD56E620087DB3A /* DefaultDeviceCell.swift */; };
+		43ABE1D52DD589940087DB3A /* EditDeviceCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43ABE1D42DD5898C0087DB3A /* EditDeviceCell.swift */; };
+		43ABE1D72DD726AA0087DB3A /* RenameDeviceViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43ABE1D62DD726A80087DB3A /* RenameDeviceViewController.swift */; };
+		43ABE1D92DD74AA90087DB3A /* CommonConfirmPopupViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43ABE1D82DD74AA70087DB3A /* CommonConfirmPopupViewController.swift */; };
+		43ABE1E22DD75B110087DB3A /* DeviceSelectViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43ABE1E12DD75B110087DB3A /* DeviceSelectViewController.swift */; };
+		43ABE1E42DD7602E0087DB3A /* DeviceModelCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43ABE1E32DD760270087DB3A /* DeviceModelCell.swift */; };
+		43AEDED62DD4D228007F09D5 /* DeviceListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43AEDED52DD4D225007F09D5 /* DeviceListViewController.swift */; };
+		43AEDED82DD4D240007F09D5 /* SettingsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43AEDED72DD4D240007F09D5 /* SettingsViewController.swift */; };
+		43AEDEDA2DD4D5CC007F09D5 /* SystemConfiguration.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 43AEDED92DD4D5CC007F09D5 /* SystemConfiguration.framework */; };
+		43CA7AF62E42E4C10020CCB0 /* WebViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43CA7AF52E42E4C10020CCB0 /* WebViewController.swift */; };
+		43E439312E0D4DF600D77FB5 /* LowBatteryPopupViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43E439302E0D4DF600D77FB5 /* LowBatteryPopupViewController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		4361ABDA2D4E278200045CE9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4361ABBB2D4E277F00045CE9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4361ABC22D4E277F00045CE9;
+			remoteInfo = SenaCamera;
+		};
+		4361ABE42D4E278200045CE9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4361ABBB2D4E277F00045CE9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4361ABC22D4E277F00045CE9;
+			remoteInfo = SenaCamera;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		430F59442E10C43E0035F76F /* SelectionViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelectionViewController.swift; sourceTree = "<group>"; };
+		430F59462E10C63D0035F76F /* SelectionCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelectionCell.swift; sourceTree = "<group>"; };
+		430F594B2E10D12E0035F76F /* ClearCacheViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClearCacheViewController.swift; sourceTree = "<group>"; };
+		430F594D2E10D84B0035F76F /* CommonOnBtnPopupViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommonOnBtnPopupViewController.swift; sourceTree = "<group>"; };
+		430F59502E10E57C0035F76F /* HelpGuideViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelpGuideViewController.swift; sourceTree = "<group>"; };
+		430F59532E1218EA0035F76F /* DeviceSettingsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceSettingsViewController.swift; sourceTree = "<group>"; };
+		430F59562E12248C0035F76F /* PreferenceViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreferenceViewController.swift; sourceTree = "<group>"; };
+		430F595B2E12BACB0035F76F /* WiFiViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WiFiViewController.swift; sourceTree = "<group>"; };
+		430F59602E12BB260035F76F /* DeviceInfoViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceInfoViewController.swift; sourceTree = "<group>"; };
+		430F59632E12BB560035F76F /* SDCardViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SDCardViewController.swift; sourceTree = "<group>"; };
+		430F59652E1372E00035F76F /* PDFViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFViewController.swift; sourceTree = "<group>"; };
+		430F596E2E1CC29D0035F76F /* SplashViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashViewController.swift; sourceTree = "<group>"; };
+		430F59712E1CCA550035F76F /* Splash2ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Splash2ViewController.swift; sourceTree = "<group>"; };
+		430F59732E1CFF640035F76F /* PrivacyViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyViewController.swift; sourceTree = "<group>"; };
+		430F59752E1D00250035F76F /* AllowAppViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AllowAppViewController.swift; sourceTree = "<group>"; };
+		4325009C2DDD5AE6003AF58C /* PreviewViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewViewController.swift; sourceTree = "<group>"; };
+		432906A92DABC9F200BD9C69 /* PCMDataPlayer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PCMDataPlayer.h; sourceTree = "<group>"; };
+		432906AA2DABC9F200BD9C69 /* PCMDataPlayer.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = PCMDataPlayer.mm; sourceTree = "<group>"; };
+		432A1CA62E32319200431DBF /* ForgotPasswordViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForgotPasswordViewController.swift; sourceTree = "<group>"; };
+		432A1CA82E3263B400431DBF /* ChangePasswordViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChangePasswordViewController.swift; sourceTree = "<group>"; };
+		432A1CAA2E330E3F00431DBF /* EditDeviceNameViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditDeviceNameViewController.swift; sourceTree = "<group>"; };
+		432A1CAC2E331A3800431DBF /* HowToConnect1ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HowToConnect1ViewController.swift; sourceTree = "<group>"; };
+		432A1CAE2E3332AF00431DBF /* MainTopBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTopBar.swift; sourceTree = "<group>"; };
+		432A1CB02E35C93400431DBF /* HowToConnect2ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HowToConnect2ViewController.swift; sourceTree = "<group>"; };
+		432A1CB82E38F39D00431DBF /* ConnectedPopupViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectedPopupViewController.swift; sourceTree = "<group>"; };
+		432A1CBA2E39069500431DBF /* NetworkMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkMonitor.swift; sourceTree = "<group>"; };
+		432A1CBD2E39143500431DBF /* DeviceManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceManager.swift; sourceTree = "<group>"; };
+		432A1CBF2E39A33D00431DBF /* TooltipView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TooltipView.swift; sourceTree = "<group>"; };
+		432A1CC12E3A193900431DBF /* LoadingBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingBarView.swift; sourceTree = "<group>"; };
+		432BEB292E03973B00CF21D9 /* BluetoothManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BluetoothManager.swift; sourceTree = "<group>"; };
+		432BEB2B2E039B7300CF21D9 /* DeviceCommandManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceCommandManager.swift; sourceTree = "<group>"; };
+		432BEB2D2E04E79000CF21D9 /* FirmwareUpdatePopupViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirmwareUpdatePopupViewController.swift; sourceTree = "<group>"; };
+		433330472E0CD8A600C8FB44 /* FirmwareUpdateViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirmwareUpdateViewController.swift; sourceTree = "<group>"; };
+		433E33DC2D7840A800D54818 /* WifiCamSDKEventListener.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = WifiCamSDKEventListener.h; sourceTree = "<group>"; };
+		433E33DD2D7840A800D54818 /* WifiCamSDKEventListener.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = WifiCamSDKEventListener.cpp; sourceTree = "<group>"; };
+		433E33DF2D78682E00D54818 /* Tool.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Tool.h; sourceTree = "<group>"; };
+		433E33E02D78682E00D54818 /* Tool.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = Tool.m; sourceTree = "<group>"; };
+		433E33E22D78C83A00D54818 /* SettingsWrapper.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SettingsWrapper.h; sourceTree = "<group>"; };
+		433E33E32D78C83A00D54818 /* SettingsWrapper.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = SettingsWrapper.mm; sourceTree = "<group>"; };
+		433E33E72D7996C300D54818 /* MediaWrapper.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = MediaWrapper.h; sourceTree = "<group>"; };
+		433E33E82D7996C300D54818 /* MediaWrapper.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = MediaWrapper.mm; sourceTree = "<group>"; };
+		433E33EF2D7AE4AD00D54818 /* ICatchFilesListViewModel.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ICatchFilesListViewModel.h; sourceTree = "<group>"; };
+		433E33F02D7AE4AD00D54818 /* ICatchFilesListViewModel.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ICatchFilesListViewModel.m; sourceTree = "<group>"; };
+		433E33F22D7AE51C00D54818 /* ICatchFileTable.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ICatchFileTable.h; sourceTree = "<group>"; };
+		433E33F32D7AE51C00D54818 /* ICatchFileTable.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ICatchFileTable.m; sourceTree = "<group>"; };
+		433E33F42D7AE51C00D54818 /* ICatchFileInfo.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ICatchFileInfo.h; sourceTree = "<group>"; };
+		433E33F52D7AE51C00D54818 /* ICatchFileInfo.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ICatchFileInfo.m; sourceTree = "<group>"; };
+		433E33F62D7AE51C00D54818 /* ICatchFileGroup.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ICatchFileGroup.h; sourceTree = "<group>"; };
+		433E33F72D7AE51C00D54818 /* ICatchFileGroup.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ICatchFileGroup.m; sourceTree = "<group>"; };
+		433E33F82D7AE51C00D54818 /* ICatchFileFilter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ICatchFileFilter.h; sourceTree = "<group>"; };
+		433E33F92D7AE51C00D54818 /* ICatchFileFilter.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ICatchFileFilter.m; sourceTree = "<group>"; };
+		4351059C2E0A3BC10000A6F6 /* SettingsItemCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsItemCell.swift; sourceTree = "<group>"; };
+		4361ABC32D4E277F00045CE9 /* SenaCamera.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SenaCamera.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4361ABC62D4E277F00045CE9 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		4361ABC82D4E277F00045CE9 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		4361ABCA2D4E277F00045CE9 /* HomeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewController.swift; sourceTree = "<group>"; };
+		4361ABCD2D4E277F00045CE9 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		4361ABCF2D4E278100045CE9 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		4361ABD22D4E278100045CE9 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		4361ABD42D4E278100045CE9 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		4361ABD92D4E278200045CE9 /* SenaCameraTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SenaCameraTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		4361ABDD2D4E278200045CE9 /* SenaCameraTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SenaCameraTests.swift; sourceTree = "<group>"; };
+		4361ABE32D4E278200045CE9 /* SenaCameraUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SenaCameraUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		4361ABE72D4E278200045CE9 /* SenaCameraUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SenaCameraUITests.swift; sourceTree = "<group>"; };
+		4361ABE92D4E278200045CE9 /* SenaCameraUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SenaCameraUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		4361ABFD2D4E527300045CE9 /* version.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = version.h; sourceTree = "<group>"; };
+		4361ABFE2D4E527300045CE9 /* buffersrc.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = buffersrc.h; sourceTree = "<group>"; };
+		4361ABFF2D4E527300045CE9 /* buffersink.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = buffersink.h; sourceTree = "<group>"; };
+		4361AC002D4E527300045CE9 /* avfilter.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = avfilter.h; sourceTree = "<group>"; };
+		4361AC022D4E527300045CE9 /* hwcontext.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = hwcontext.h; sourceTree = "<group>"; };
+		4361AC032D4E527300045CE9 /* time.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = time.h; sourceTree = "<group>"; };
+		4361AC042D4E527300045CE9 /* hwcontext_cuda.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = hwcontext_cuda.h; sourceTree = "<group>"; };
+		4361AC052D4E527300045CE9 /* intfloat.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = intfloat.h; sourceTree = "<group>"; };
+		4361AC062D4E527300045CE9 /* error.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = error.h; sourceTree = "<group>"; };
+		4361AC072D4E527300045CE9 /* fifo.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = fifo.h; sourceTree = "<group>"; };
+		4361AC082D4E527300045CE9 /* blowfish.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = blowfish.h; sourceTree = "<group>"; };
+		4361AC092D4E527300045CE9 /* hwcontext_mediacodec.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = hwcontext_mediacodec.h; sourceTree = "<group>"; };
+		4361AC0A2D4E527300045CE9 /* replaygain.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = replaygain.h; sourceTree = "<group>"; };
+		4361AC0B2D4E527300045CE9 /* version.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = version.h; sourceTree = "<group>"; };
+		4361AC0C2D4E527300045CE9 /* murmur3.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = murmur3.h; sourceTree = "<group>"; };
+		4361AC0D2D4E527300045CE9 /* stereo3d.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = stereo3d.h; sourceTree = "<group>"; };
+		4361AC0E2D4E527300045CE9 /* samplefmt.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = samplefmt.h; sourceTree = "<group>"; };
+		4361AC0F2D4E527300045CE9 /* pixdesc.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = pixdesc.h; sourceTree = "<group>"; };
+		4361AC102D4E527300045CE9 /* base64.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = base64.h; sourceTree = "<group>"; };
+		4361AC112D4E527300045CE9 /* rational.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rational.h; sourceTree = "<group>"; };
+		4361AC122D4E527300045CE9 /* sha.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = sha.h; sourceTree = "<group>"; };
+		4361AC132D4E527300045CE9 /* motion_vector.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = motion_vector.h; sourceTree = "<group>"; };
+		4361AC142D4E527300045CE9 /* avconfig.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = avconfig.h; sourceTree = "<group>"; };
+		4361AC152D4E527300045CE9 /* lfg.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = lfg.h; sourceTree = "<group>"; };
+		4361AC162D4E527300045CE9 /* avutil.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = avutil.h; sourceTree = "<group>"; };
+		4361AC172D4E527300045CE9 /* xtea.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = xtea.h; sourceTree = "<group>"; };
+		4361AC182D4E527300045CE9 /* crc.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = crc.h; sourceTree = "<group>"; };
+		4361AC192D4E527300045CE9 /* hwcontext_vdpau.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = hwcontext_vdpau.h; sourceTree = "<group>"; };
+		4361AC1A2D4E527300045CE9 /* frame.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = frame.h; sourceTree = "<group>"; };
+		4361AC1B2D4E527300045CE9 /* file.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = file.h; sourceTree = "<group>"; };
+		4361AC1C2D4E527300045CE9 /* md5.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = md5.h; sourceTree = "<group>"; };
+		4361AC1D2D4E527300045CE9 /* cast5.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = cast5.h; sourceTree = "<group>"; };
+		4361AC1E2D4E527300045CE9 /* hwcontext_vaapi.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = hwcontext_vaapi.h; sourceTree = "<group>"; };
+		4361AC1F2D4E527300045CE9 /* spherical.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = spherical.h; sourceTree = "<group>"; };
+		4361AC202D4E527300045CE9 /* ffversion.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ffversion.h; sourceTree = "<group>"; };
+		4361AC212D4E527300045CE9 /* audio_fifo.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = audio_fifo.h; sourceTree = "<group>"; };
+		4361AC222D4E527300045CE9 /* tree.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = tree.h; sourceTree = "<group>"; };
+		4361AC232D4E527300045CE9 /* threadmessage.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = threadmessage.h; sourceTree = "<group>"; };
+		4361AC242D4E527300045CE9 /* attributes.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = attributes.h; sourceTree = "<group>"; };
+		4361AC252D4E527300045CE9 /* adler32.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = adler32.h; sourceTree = "<group>"; };
+		4361AC262D4E527300045CE9 /* hwcontext_d3d11va.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = hwcontext_d3d11va.h; sourceTree = "<group>"; };
+		4361AC272D4E527300045CE9 /* timecode.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = timecode.h; sourceTree = "<group>"; };
+		4361AC282D4E527300045CE9 /* tx.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = tx.h; sourceTree = "<group>"; };
+		4361AC292D4E527300045CE9 /* sha512.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = sha512.h; sourceTree = "<group>"; };
+		4361AC2A2D4E527300045CE9 /* hwcontext_dxva2.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = hwcontext_dxva2.h; sourceTree = "<group>"; };
+		4361AC2B2D4E527300045CE9 /* display.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = display.h; sourceTree = "<group>"; };
+		4361AC2C2D4E527300045CE9 /* buffer.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = buffer.h; sourceTree = "<group>"; };
+		4361AC2D2D4E527300045CE9 /* camellia.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = camellia.h; sourceTree = "<group>"; };
+		4361AC2E2D4E527300045CE9 /* pixelutils.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = pixelutils.h; sourceTree = "<group>"; };
+		4361AC2F2D4E527300045CE9 /* hwcontext_drm.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = hwcontext_drm.h; sourceTree = "<group>"; };
+		4361AC302D4E527300045CE9 /* common.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = common.h; sourceTree = "<group>"; };
+		4361AC312D4E527300045CE9 /* hmac.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = hmac.h; sourceTree = "<group>"; };
+		4361AC322D4E527300045CE9 /* eval.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = eval.h; sourceTree = "<group>"; };
+		4361AC332D4E527300045CE9 /* dict.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = dict.h; sourceTree = "<group>"; };
+		4361AC342D4E527300045CE9 /* random_seed.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = random_seed.h; sourceTree = "<group>"; };
+		4361AC352D4E527300045CE9 /* opt.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = opt.h; sourceTree = "<group>"; };
+		4361AC362D4E527300045CE9 /* mastering_display_metadata.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = mastering_display_metadata.h; sourceTree = "<group>"; };
+		4361AC372D4E527300045CE9 /* log.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = log.h; sourceTree = "<group>"; };
+		4361AC382D4E527300045CE9 /* aes.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = aes.h; sourceTree = "<group>"; };
+		4361AC392D4E527300045CE9 /* macros.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = macros.h; sourceTree = "<group>"; };
+		4361AC3A2D4E527300045CE9 /* bswap.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = bswap.h; sourceTree = "<group>"; };
+		4361AC3B2D4E527300045CE9 /* rc4.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = rc4.h; sourceTree = "<group>"; };
+		4361AC3C2D4E527300045CE9 /* tea.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = tea.h; sourceTree = "<group>"; };
+		4361AC3D2D4E527300045CE9 /* cpu.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = cpu.h; sourceTree = "<group>"; };
+		4361AC3E2D4E527300045CE9 /* lzo.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = lzo.h; sourceTree = "<group>"; };
+		4361AC3F2D4E527300045CE9 /* des.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = des.h; sourceTree = "<group>"; };
+		4361AC402D4E527300045CE9 /* channel_layout.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = channel_layout.h; sourceTree = "<group>"; };
+		4361AC412D4E527300045CE9 /* encryption_info.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = encryption_info.h; sourceTree = "<group>"; };
+		4361AC422D4E527300045CE9 /* twofish.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = twofish.h; sourceTree = "<group>"; };
+		4361AC432D4E527300045CE9 /* imgutils.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = imgutils.h; sourceTree = "<group>"; };
+		4361AC442D4E527300045CE9 /* hwcontext_videotoolbox.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = hwcontext_videotoolbox.h; sourceTree = "<group>"; };
+		4361AC452D4E527300045CE9 /* mem.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = mem.h; sourceTree = "<group>"; };
+		4361AC462D4E527300045CE9 /* parseutils.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = parseutils.h; sourceTree = "<group>"; };
+		4361AC472D4E527300045CE9 /* ripemd.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ripemd.h; sourceTree = "<group>"; };
+		4361AC482D4E527300045CE9 /* bprint.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = bprint.h; sourceTree = "<group>"; };
+		4361AC492D4E527300045CE9 /* hdr_dynamic_metadata.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = hdr_dynamic_metadata.h; sourceTree = "<group>"; };
+		4361AC4A2D4E527300045CE9 /* hwcontext_qsv.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = hwcontext_qsv.h; sourceTree = "<group>"; };
+		4361AC4B2D4E527300045CE9 /* pixfmt.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = pixfmt.h; sourceTree = "<group>"; };
+		4361AC4C2D4E527300045CE9 /* aes_ctr.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = aes_ctr.h; sourceTree = "<group>"; };
+		4361AC4D2D4E527300045CE9 /* timestamp.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = timestamp.h; sourceTree = "<group>"; };
+		4361AC4E2D4E527300045CE9 /* downmix_info.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = downmix_info.h; sourceTree = "<group>"; };
+		4361AC4F2D4E527300045CE9 /* avassert.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = avassert.h; sourceTree = "<group>"; };
+		4361AC502D4E527300045CE9 /* hash.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = hash.h; sourceTree = "<group>"; };
+		4361AC512D4E527300045CE9 /* mathematics.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = mathematics.h; sourceTree = "<group>"; };
+		4361AC522D4E527300045CE9 /* intreadwrite.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = intreadwrite.h; sourceTree = "<group>"; };
+		4361AC532D4E527300045CE9 /* avstring.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = avstring.h; sourceTree = "<group>"; };
+		4361AC552D4E527300045CE9 /* version.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = version.h; sourceTree = "<group>"; };
+		4361AC562D4E527300045CE9 /* avdevice.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = avdevice.h; sourceTree = "<group>"; };
+		4361AC582D4E527300045CE9 /* version.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = version.h; sourceTree = "<group>"; };
+		4361AC592D4E527300045CE9 /* avio.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = avio.h; sourceTree = "<group>"; };
+		4361AC5A2D4E527300045CE9 /* avformat.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = avformat.h; sourceTree = "<group>"; };
+		4361AC5C2D4E527300045CE9 /* version.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = version.h; sourceTree = "<group>"; };
+		4361AC5D2D4E527300045CE9 /* swscale.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = swscale.h; sourceTree = "<group>"; };
+		4361AC5F2D4E527300045CE9 /* adts_parser.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = adts_parser.h; sourceTree = "<group>"; };
+		4361AC602D4E527300045CE9 /* avcodec.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = avcodec.h; sourceTree = "<group>"; };
+		4361AC612D4E527300045CE9 /* version.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = version.h; sourceTree = "<group>"; };
+		4361AC622D4E527300045CE9 /* vdpau.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = vdpau.h; sourceTree = "<group>"; };
+		4361AC632D4E527300045CE9 /* qsv.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = qsv.h; sourceTree = "<group>"; };
+		4361AC642D4E527300045CE9 /* vaapi.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = vaapi.h; sourceTree = "<group>"; };
+		4361AC652D4E527300045CE9 /* videotoolbox.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = videotoolbox.h; sourceTree = "<group>"; };
+		4361AC662D4E527300045CE9 /* xvmc.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = xvmc.h; sourceTree = "<group>"; };
+		4361AC672D4E527300045CE9 /* mediacodec.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = mediacodec.h; sourceTree = "<group>"; };
+		4361AC682D4E527300045CE9 /* d3d11va.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = d3d11va.h; sourceTree = "<group>"; };
+		4361AC692D4E527300045CE9 /* avfft.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = avfft.h; sourceTree = "<group>"; };
+		4361AC6A2D4E527300045CE9 /* jni.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = jni.h; sourceTree = "<group>"; };
+		4361AC6B2D4E527300045CE9 /* dirac.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = dirac.h; sourceTree = "<group>"; };
+		4361AC6C2D4E527300045CE9 /* avdct.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = avdct.h; sourceTree = "<group>"; };
+		4361AC6D2D4E527300045CE9 /* ac3_parser.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ac3_parser.h; sourceTree = "<group>"; };
+		4361AC6E2D4E527300045CE9 /* vorbis_parser.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = vorbis_parser.h; sourceTree = "<group>"; };
+		4361AC6F2D4E527300045CE9 /* dxva2.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = dxva2.h; sourceTree = "<group>"; };
+		4361AC702D4E527300045CE9 /* dv_profile.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = dv_profile.h; sourceTree = "<group>"; };
+		4361AC722D4E527300045CE9 /* version.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = version.h; sourceTree = "<group>"; };
+		4361AC732D4E527300045CE9 /* swresample.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = swresample.h; sourceTree = "<group>"; };
+		4361AC752D4E527300045CE9 /* libavutil.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; path = libavutil.a; sourceTree = "<group>"; };
+		4361AC762D4E527300045CE9 /* libavfilter.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; path = libavfilter.a; sourceTree = "<group>"; };
+		4361AC772D4E527300045CE9 /* libavcodec.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; path = libavcodec.a; sourceTree = "<group>"; };
+		4361AC782D4E527300045CE9 /* libavformat.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; path = libavformat.a; sourceTree = "<group>"; };
+		4361AC792D4E527300045CE9 /* libavdevice.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; path = libavdevice.a; sourceTree = "<group>"; };
+		4361AC7A2D4E527300045CE9 /* libswresample.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; path = libswresample.a; sourceTree = "<group>"; };
+		4361AC7B2D4E527300045CE9 /* libswscale.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; path = libswscale.a; sourceTree = "<group>"; };
+		4361AC7E2D4E527300045CE9 /* ICatchPancamImage.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchPancamImage.h; sourceTree = "<group>"; };
+		4361AC7F2D4E527300045CE9 /* ICatchPancamLog.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchPancamLog.h; sourceTree = "<group>"; };
+		4361AC802D4E527300045CE9 /* ICatchIPancamImage.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchIPancamImage.h; sourceTree = "<group>"; };
+		4361AC812D4E527300045CE9 /* ICatchIPancamPreview.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchIPancamPreview.h; sourceTree = "<group>"; };
+		4361AC822D4E527300045CE9 /* ICatchIPancamListener.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchIPancamListener.h; sourceTree = "<group>"; };
+		4361AC832D4E527300045CE9 /* ICatchIPancamVideoPlayback.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchIPancamVideoPlayback.h; sourceTree = "<group>"; };
+		4361AC852D4E527300045CE9 /* ICatchIStreamControl.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchIStreamControl.h; sourceTree = "<group>"; };
+		4361AC862D4E527300045CE9 /* ICatchIStreamVideoDecoder.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchIStreamVideoDecoder.h; sourceTree = "<group>"; };
+		4361AC872D4E527300045CE9 /* ICatchIStreamProvider.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchIStreamProvider.h; sourceTree = "<group>"; };
+		4361AC882D4E527300045CE9 /* ICatchIStreamAudioDecoder.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchIStreamAudioDecoder.h; sourceTree = "<group>"; };
+		4361AC892D4E527300045CE9 /* ICatchIStreamPublish.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchIStreamPublish.h; sourceTree = "<group>"; };
+		4361AC8A2D4E527300045CE9 /* ICatchIStreamStablization.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchIStreamStablization.h; sourceTree = "<group>"; };
+		4361AC8B2D4E527300045CE9 /* ICatchIPancamRender.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchIPancamRender.h; sourceTree = "<group>"; };
+		4361AC8C2D4E527300045CE9 /* ICatchIGLTypes.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchIGLTypes.h; sourceTree = "<group>"; };
+		4361AC8E2D4E527300045CE9 /* ICatchSurfaceContext.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchSurfaceContext.h; sourceTree = "<group>"; };
+		4361AC8F2D4E527300045CE9 /* ICatchSurfaceRender.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchSurfaceRender.h; sourceTree = "<group>"; };
+		4361AC902D4E527300045CE9 /* ICatchSurfaceContext_IOS.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchSurfaceContext_IOS.h; sourceTree = "<group>"; };
+		4361AC912D4E527300045CE9 /* ICatchSurfaceContext_WindowsEGL.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchSurfaceContext_WindowsEGL.h; sourceTree = "<group>"; };
+		4361AC922D4E527300045CE9 /* ICatchSurfaceContext_Android.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchSurfaceContext_Android.h; sourceTree = "<group>"; };
+		4361AC932D4E527300045CE9 /* ICatchSurfaceContext_Windows.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchSurfaceContext_Windows.h; sourceTree = "<group>"; };
+		4361AC952D4E527300045CE9 /* ICatchGLColor.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchGLColor.h; sourceTree = "<group>"; };
+		4361AC962D4E527300045CE9 /* CredentialSDK.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CredentialSDK.h; sourceTree = "<group>"; };
+		4361AC972D4E527300045CE9 /* ICatchGLPanoramaType.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchGLPanoramaType.h; sourceTree = "<group>"; };
+		4361AC982D4E527300045CE9 /* ICatchGLByteArray.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchGLByteArray.h; sourceTree = "<group>"; };
+		4361AC992D4E527300045CE9 /* ICatchGLLogLevel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchGLLogLevel.h; sourceTree = "<group>"; };
+		4361AC9A2D4E527300045CE9 /* ICatchGLDisplayPPI.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchGLDisplayPPI.h; sourceTree = "<group>"; };
+		4361AC9B2D4E527300045CE9 /* ICatchGLPoint.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchGLPoint.h; sourceTree = "<group>"; };
+		4361AC9C2D4E527300045CE9 /* ICatchGLEvent.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchGLEvent.h; sourceTree = "<group>"; };
+		4361AC9D2D4E527300045CE9 /* ICatchGLDepthImage.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchGLDepthImage.h; sourceTree = "<group>"; };
+		4361AC9E2D4E527300045CE9 /* ICatchGLVertexInfo.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchGLVertexInfo.h; sourceTree = "<group>"; };
+		4361AC9F2D4E527300045CE9 /* ICatchGLImage.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchGLImage.h; sourceTree = "<group>"; };
+		4361ACA02D4E527300045CE9 /* ICatchGLEventID.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchGLEventID.h; sourceTree = "<group>"; };
+		4361ACA12D4E527300045CE9 /* ICatchGLFloatArray.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchGLFloatArray.h; sourceTree = "<group>"; };
+		4361ACA22D4E527300045CE9 /* ICatchGLSurfaceType.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchGLSurfaceType.h; sourceTree = "<group>"; };
+		4361ACA32D4E527300045CE9 /* ICatchGLLogType.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchGLLogType.h; sourceTree = "<group>"; };
+		4361ACA42D4E527300045CE9 /* ICatchGLStablizationInfo.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchGLStablizationInfo.h; sourceTree = "<group>"; };
+		4361ACA52D4E527300045CE9 /* ICatchGLRotation.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchGLRotation.h; sourceTree = "<group>"; };
+		4361ACA62D4E527300045CE9 /* ICatchPancamInfo.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchPancamInfo.h; sourceTree = "<group>"; };
+		4361ACA82D4E527300045CE9 /* ICatchIPancamGLTransform.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchIPancamGLTransform.h; sourceTree = "<group>"; };
+		4361ACA92D4E527300045CE9 /* ICatchIPancamGL.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchIPancamGL.h; sourceTree = "<group>"; };
+		4361ACAA2D4E527300045CE9 /* ICatchPancamSession.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchPancamSession.h; sourceTree = "<group>"; };
+		4361ACAB2D4E527300045CE9 /* ICatchIGLFunctions.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchIGLFunctions.h; sourceTree = "<group>"; };
+		4361ACAC2D4E527300045CE9 /* ICatchIPancamControl.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchIPancamControl.h; sourceTree = "<group>"; };
+		4361ACAD2D4E527300045CE9 /* ICatchPancamConfig.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchPancamConfig.h; sourceTree = "<group>"; };
+		4361ACAF2D4E527300045CE9 /* libpanorama_vr_iPhoneOS.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; path = libpanorama_vr_iPhoneOS.a; sourceTree = "<group>"; };
+		4361ACB32D4E527300045CE9 /* ICatchVideoFormat.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchVideoFormat.h; sourceTree = "<group>"; };
+		4361ACB42D4E527300045CE9 /* ICatchJPEGStreamParam.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchJPEGStreamParam.h; sourceTree = "<group>"; };
+		4361ACB52D4E527300045CE9 /* ICatchRect.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchRect.h; sourceTree = "<group>"; };
+		4361ACB62D4E527300045CE9 /* ICatchStreamParam.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchStreamParam.h; sourceTree = "<group>"; };
+		4361ACB82D4E527300045CE9 /* ICatchITransport.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchITransport.h; sourceTree = "<group>"; };
+		4361ACB92D4E527300045CE9 /* ICatchUVCIsoTransport.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchUVCIsoTransport.h; sourceTree = "<group>"; };
+		4361ACBA2D4E527300045CE9 /* ICatchDshowTransport.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchDshowTransport.h; sourceTree = "<group>"; };
+		4361ACBB2D4E527300045CE9 /* ICatchUVCDepthTransport.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchUVCDepthTransport.h; sourceTree = "<group>"; };
+		4361ACBC2D4E527300045CE9 /* ICatchDepthNetTransportLogger.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchDepthNetTransportLogger.h; sourceTree = "<group>"; };
+		4361ACBD2D4E527300045CE9 /* ICatchUsbScsiTransport.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchUsbScsiTransport.h; sourceTree = "<group>"; };
+		4361ACBE2D4E527300045CE9 /* ICatchUVCBulkTransport.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchUVCBulkTransport.h; sourceTree = "<group>"; };
+		4361ACBF2D4E527300045CE9 /* ICatchINETTransport.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchINETTransport.h; sourceTree = "<group>"; };
+		4361ACC02D4E527300045CE9 /* ICatchDepthNetTransport.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchDepthNetTransport.h; sourceTree = "<group>"; };
+		4361ACC12D4E527300045CE9 /* ICatchError.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchError.h; sourceTree = "<group>"; };
+		4361ACC22D4E527300045CE9 /* ICatchGyroInfo.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchGyroInfo.h; sourceTree = "<group>"; };
+		4361ACC32D4E527300045CE9 /* ICatchFrameBuffer.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchFrameBuffer.h; sourceTree = "<group>"; };
+		4361ACC42D4E527300045CE9 /* ICatchJPEGStreamParamWithPort.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchJPEGStreamParamWithPort.h; sourceTree = "<group>"; };
+		4361ACC52D4E527300045CE9 /* ICatchH264StreamParam.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchH264StreamParam.h; sourceTree = "<group>"; };
+		4361ACC62D4E527300045CE9 /* ICatchAudioFormat.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchAudioFormat.h; sourceTree = "<group>"; };
+		4361ACC72D4E527300045CE9 /* ICatchFileType.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchFileType.h; sourceTree = "<group>"; };
+		4361ACC82D4E527300045CE9 /* ICatchCodec.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchCodec.h; sourceTree = "<group>"; };
+		4361ACC92D4E527300045CE9 /* ICatchImageSize.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchImageSize.h; sourceTree = "<group>"; };
+		4361ACCA2D4E527300045CE9 /* ICatchExtensionInfo.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchExtensionInfo.h; sourceTree = "<group>"; };
+		4361ACCB2D4E527300045CE9 /* ICatchFile.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchFile.h; sourceTree = "<group>"; };
+		4361ACCC2D4E527300045CE9 /* ICatchTransportType.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchTransportType.h; sourceTree = "<group>"; };
+		4361ACCD2D4E527300045CE9 /* WindowsApi.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WindowsApi.h; sourceTree = "<group>"; };
+		4361ACCE2D4E527300045CE9 /* ICatchReliant_version.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchReliant_version.h; sourceTree = "<group>"; };
+		4361ACD02D4E527300045CE9 /* libreliant_iPhoneOS.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; path = libreliant_iPhoneOS.a; sourceTree = "<group>"; };
+		4361ACD32D4E527300045CE9 /* ICatchICameraListener.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchICameraListener.h; sourceTree = "<group>"; };
+		4361ACD42D4E527300045CE9 /* ICatchCameraControl.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchCameraControl.h; sourceTree = "<group>"; };
+		4361ACD52D4E527300045CE9 /* ICatchCameraState.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchCameraState.h; sourceTree = "<group>"; };
+		4361ACD62D4E527300045CE9 /* ICatchCameraProperty.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchCameraProperty.h; sourceTree = "<group>"; };
+		4361ACD72D4E527300045CE9 /* ICatchCameraSession.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchCameraSession.h; sourceTree = "<group>"; };
+		4361ACD82D4E527300045CE9 /* ICatchCameraInfo.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchCameraInfo.h; sourceTree = "<group>"; };
+		4361ACDA2D4E527300045CE9 /* ICatchCamWhiteBalance.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchCamWhiteBalance.h; sourceTree = "<group>"; };
+		4361ACDB2D4E527300045CE9 /* ICatchCamWifiMode.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchCamWifiMode.h; sourceTree = "<group>"; };
+		4361ACDC2D4E527300045CE9 /* ICatchCamVideoSize.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchCamVideoSize.h; sourceTree = "<group>"; };
+		4361ACDD2D4E527300045CE9 /* ICatchCamSensorCount.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchCamSensorCount.h; sourceTree = "<group>"; };
+		4361ACDE2D4E527300045CE9 /* ICatchCamPropDataType.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchCamPropDataType.h; sourceTree = "<group>"; };
+		4361ACDF2D4E527300045CE9 /* ICatchCamEvent.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchCamEvent.h; sourceTree = "<group>"; };
+		4361ACE02D4E527300045CE9 /* ICatchCamLightFrequency.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchCamLightFrequency.h; sourceTree = "<group>"; };
+		4361ACE12D4E527300045CE9 /* ICatchCamError.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchCamError.h; sourceTree = "<group>"; };
+		4361ACE22D4E527300045CE9 /* ICatchCamLogType.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchCamLogType.h; sourceTree = "<group>"; };
+		4361ACE32D4E527300045CE9 /* ICatchCamPropFormFlag.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchCamPropFormFlag.h; sourceTree = "<group>"; };
+		4361ACE42D4E527300045CE9 /* ICatchCamPreviewMode.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchCamPreviewMode.h; sourceTree = "<group>"; };
+		4361ACE52D4E527300045CE9 /* ICatchCamLogLevel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchCamLogLevel.h; sourceTree = "<group>"; };
+		4361ACE62D4E527300045CE9 /* ICatchCamFeatureID.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchCamFeatureID.h; sourceTree = "<group>"; };
+		4361ACE72D4E527300045CE9 /* ICatchCamVideoRecordStatus.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchCamVideoRecordStatus.h; sourceTree = "<group>"; };
+		4361ACE82D4E527300045CE9 /* ICatchCamFileFormat.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchCamFileFormat.h; sourceTree = "<group>"; };
+		4361ACE92D4E527300045CE9 /* ICatchCamDateStamp.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchCamDateStamp.h; sourceTree = "<group>"; };
+		4361ACEA2D4E527300045CE9 /* ICatchCamProperty.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchCamProperty.h; sourceTree = "<group>"; };
+		4361ACEB2D4E527300045CE9 /* ICatchCamListFileFilter.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchCamListFileFilter.h; sourceTree = "<group>"; };
+		4361ACEC2D4E527300045CE9 /* ICatchCamBurstNumber.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchCamBurstNumber.h; sourceTree = "<group>"; };
+		4361ACED2D4E527300045CE9 /* ICatchCamCaptureDelay.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchCamCaptureDelay.h; sourceTree = "<group>"; };
+		4361ACEE2D4E527300045CE9 /* ICatchCamEventID.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchCamEventID.h; sourceTree = "<group>"; };
+		4361ACEF2D4E527300045CE9 /* ICatchCamMode.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchCamMode.h; sourceTree = "<group>"; };
+		4361ACF02D4E527300045CE9 /* ICatchCameraPlayback.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchCameraPlayback.h; sourceTree = "<group>"; };
+		4361ACF12D4E527300045CE9 /* ICatchCameraAssist.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchCameraAssist.h; sourceTree = "<group>"; };
+		4361ACF22D4E527300045CE9 /* ICatchCameraConfig.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchCameraConfig.h; sourceTree = "<group>"; };
+		4361ACF32D4E527300045CE9 /* ICatchCameraLog.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchCameraLog.h; sourceTree = "<group>"; };
+		4361ACF42D4E527300045CE9 /* ICatchCameraUtil.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ICatchCameraUtil.h; sourceTree = "<group>"; };
+		4361ACF62D4E527300045CE9 /* libcontrol_iPhoneOS.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; path = libcontrol_iPhoneOS.a; sourceTree = "<group>"; };
+		4361AD012D4E5A4200045CE9 /* SDKImportHeader.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SDKImportHeader.h; sourceTree = "<group>"; };
+		4361AD152D4F16EA00045CE9 /* SenaCamera.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SenaCamera.entitlements; sourceTree = "<group>"; };
+		4361AD1D2D55A2C200045CE9 /* SDKBridge.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SDKBridge.m; sourceTree = "<group>"; };
+		4361AD1F2D55A2EB00045CE9 /* SDKBridge.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SDKBridge.h; sourceTree = "<group>"; };
+		4361AD202D5C9DD300045CE9 /* ICatchtekControl.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ICatchtekControl.h; sourceTree = "<group>"; };
+		4361AD212D5C9DF800045CE9 /* ICatchtekReliant.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ICatchtekReliant.h; sourceTree = "<group>"; };
+		4361AD222D5CA99400045CE9 /* SDKBridgeWrapper.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = SDKBridgeWrapper.mm; sourceTree = "<group>"; };
+		4361AD242D5CA9CB00045CE9 /* SDKBridgeWrapper.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SDKBridgeWrapper.h; sourceTree = "<group>"; };
+		4361AD352D5D161D00045CE9 /* WifiCamControl.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WifiCamControl.h; sourceTree = "<group>"; };
+		4361AD362D5D161E00045CE9 /* WifiCamControl.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WifiCamControl.m; sourceTree = "<group>"; };
+		4361AD472D5D16B700045CE9 /* WifiCamCamera.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WifiCamCamera.m; sourceTree = "<group>"; };
+		4361AD482D5D16B700045CE9 /* WifiCamCamera.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WifiCamCamera.h; sourceTree = "<group>"; };
+		4361AD4A2D5D179E00045CE9 /* WifiCamManager.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WifiCamManager.m; sourceTree = "<group>"; };
+		4361AD4B2D5D179E00045CE9 /* WifiCamManager.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WifiCamManager.h; sourceTree = "<group>"; };
+		4361AD4D2D5D186400045CE9 /* WifiCam.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WifiCam.m; sourceTree = "<group>"; };
+		4361AD4E2D5D186400045CE9 /* WifiCam.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WifiCam.h; sourceTree = "<group>"; };
+		4361AD502D5D19E400045CE9 /* WifiCamPhotoGallery.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WifiCamPhotoGallery.h; sourceTree = "<group>"; };
+		4361AD512D5D19E400045CE9 /* WifiCamPhotoGallery.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WifiCamPhotoGallery.m; sourceTree = "<group>"; };
+		4361AD532D5D1A6D00045CE9 /* WifiCamFileTable.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WifiCamFileTable.m; sourceTree = "<group>"; };
+		4361AD542D5D1A6D00045CE9 /* WifiCamFileTable.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WifiCamFileTable.h; sourceTree = "<group>"; };
+		4361AD562D5D1BA700045CE9 /* WifiCamControlCenter.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WifiCamControlCenter.h; sourceTree = "<group>"; };
+		4361AD572D5D1BA700045CE9 /* WifiCamControlCenter.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WifiCamControlCenter.m; sourceTree = "<group>"; };
+		4361AD592D5D1BE000045CE9 /* WifiCamCommonControl.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WifiCamCommonControl.h; sourceTree = "<group>"; };
+		4361AD5A2D5D1BE000045CE9 /* WifiCamCommonControl.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WifiCamCommonControl.m; sourceTree = "<group>"; };
+		4361AD5C2D5D1DF000045CE9 /* WifiCamObserver.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WifiCamObserver.h; sourceTree = "<group>"; };
+		4361AD5D2D5D1DF000045CE9 /* WifiCamObserver.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WifiCamObserver.m; sourceTree = "<group>"; };
+		4361AD5F2D5D200E00045CE9 /* WifiCamPlaybackControl.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WifiCamPlaybackControl.h; sourceTree = "<group>"; };
+		4361AD602D5D200F00045CE9 /* WifiCamActionControl.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WifiCamActionControl.m; sourceTree = "<group>"; };
+		4361AD612D5D200F00045CE9 /* WifiCamPlaybackControl.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WifiCamPlaybackControl.m; sourceTree = "<group>"; };
+		4361AD622D5D200F00045CE9 /* WifiCamFileControl.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WifiCamFileControl.m; sourceTree = "<group>"; };
+		4361AD632D5D200F00045CE9 /* WifiCamActionControl.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WifiCamActionControl.h; sourceTree = "<group>"; };
+		4361AD642D5D200F00045CE9 /* WifiCamPropertyControl.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WifiCamPropertyControl.m; sourceTree = "<group>"; };
+		4361AD652D5D200F00045CE9 /* WifiCamPropertyControl.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WifiCamPropertyControl.h; sourceTree = "<group>"; };
+		4361AD662D5D200F00045CE9 /* WifiCamFileControl.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WifiCamFileControl.h; sourceTree = "<group>"; };
+		4361AD6B2D5D208500045CE9 /* WifiCamCollectionViewSelectedCellTable.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WifiCamCollectionViewSelectedCellTable.h; sourceTree = "<group>"; };
+		4361AD6C2D5D208500045CE9 /* WifiCamCollectionViewSelectedCellTable.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WifiCamCollectionViewSelectedCellTable.m; sourceTree = "<group>"; };
+		4361AD6E2D5D256F00045CE9 /* WifiCamAlertTable.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WifiCamAlertTable.h; sourceTree = "<group>"; };
+		4361AD6F2D5D256F00045CE9 /* WifiCamAlertTable.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WifiCamAlertTable.m; sourceTree = "<group>"; };
+		4361AD712D5D25A300045CE9 /* WifiCamAVData.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WifiCamAVData.m; sourceTree = "<group>"; };
+		4361AD722D5D25A300045CE9 /* WifiCamAVData.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WifiCamAVData.h; sourceTree = "<group>"; };
+		4361AD742D5D270A00045CE9 /* PanCamSDK.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PanCamSDK.h; sourceTree = "<group>"; };
+		4361AD752D5D270B00045CE9 /* PanCamSDK.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PanCamSDK.m; sourceTree = "<group>"; };
+		4361AD772D5D272E00045CE9 /* SDKPrivate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SDKPrivate.h; sourceTree = "<group>"; };
+		4361AD782D5D276200045CE9 /* StreamObserver.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = StreamObserver.m; sourceTree = "<group>"; };
+		4361AD792D5D276200045CE9 /* StreamObserver.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = StreamObserver.h; sourceTree = "<group>"; };
+		4361AD7B2D5D280A00045CE9 /* CRawImageUtil.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CRawImageUtil.h; sourceTree = "<group>"; };
+		4361AD7C2D5D280A00045CE9 /* CRawImageUtil.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CRawImageUtil.m; sourceTree = "<group>"; };
+		4361AD7E2D5D284D00045CE9 /* H264StreamParameter.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = H264StreamParameter.cpp; sourceTree = "<group>"; };
+		4361AD7F2D5D284D00045CE9 /* H264StreamParameter.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = H264StreamParameter.h; sourceTree = "<group>"; };
+		4361AD812D5D2EC200045CE9 /* WifiCamStaticData.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WifiCamStaticData.h; sourceTree = "<group>"; };
+		4361AD822D5D2EC200045CE9 /* WifiCamStaticData.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WifiCamStaticData.m; sourceTree = "<group>"; };
+		4361AD852D5D30AB00045CE9 /* UtilsMacro.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = UtilsMacro.h; sourceTree = "<group>"; };
+		4361AD872D5D39B600045CE9 /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT; };
+		4361AD892D5D39BE00045CE9 /* AudioToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AudioToolbox.framework; path = System/Library/Frameworks/AudioToolbox.framework; sourceTree = SDKROOT; };
+		4361AD8B2D5D3A2900045CE9 /* VideoToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = VideoToolbox.framework; path = System/Library/Frameworks/VideoToolbox.framework; sourceTree = SDKROOT; };
+		4361AD8D2D5D3A3500045CE9 /* CoreMedia.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreMedia.framework; path = System/Library/Frameworks/CoreMedia.framework; sourceTree = SDKROOT; };
+		4361AD8F2D5D3A4000045CE9 /* CoreVideo.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreVideo.framework; path = System/Library/Frameworks/CoreVideo.framework; sourceTree = SDKROOT; };
+		4361AD912D5D3A4C00045CE9 /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = System/Library/Frameworks/CoreGraphics.framework; sourceTree = SDKROOT; };
+		4361AD932D5D3A8900045CE9 /* libbz2.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libbz2.tbd; path = usr/lib/libbz2.tbd; sourceTree = SDKROOT; };
+		4361AD952D5D803A00045CE9 /* libz.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libz.tbd; path = usr/lib/libz.tbd; sourceTree = SDKROOT; };
+		4361AD972D5D80F600045CE9 /* libiconv.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libiconv.tbd; path = usr/lib/libiconv.tbd; sourceTree = SDKROOT; };
+		4361AD992D5D813100045CE9 /* Photos.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Photos.framework; path = System/Library/Frameworks/Photos.framework; sourceTree = SDKROOT; };
+		4361AD9B2D5E27DA00045CE9 /* ControlWrapper.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ControlWrapper.h; sourceTree = "<group>"; };
+		4361AD9C2D5E27F300045CE9 /* ControlWrapper.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = ControlWrapper.mm; sourceTree = "<group>"; };
+		4361AD9E2D5E357D00045CE9 /* StreamSDKEventListener.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = StreamSDKEventListener.hpp; sourceTree = "<group>"; };
+		4361AD9F2D5E357D00045CE9 /* StreamSDKEventListener.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = StreamSDKEventListener.cpp; sourceTree = "<group>"; };
+		4361ADA12D5E35AB00045CE9 /* WifiCamEvent.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WifiCamEvent.m; sourceTree = "<group>"; };
+		4361ADA22D5E35AB00045CE9 /* WifiCamEvent.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WifiCamEvent.h; sourceTree = "<group>"; };
+		436AC55E2DE7406B009462ED /* SavingPopupViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavingPopupViewController.swift; sourceTree = "<group>"; };
+		436AC5602DE757DA009462ED /* DeletingPopupViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeletingPopupViewController.swift; sourceTree = "<group>"; };
+		436AC5632DE93745009462ED /* AgreeConfirmPopupViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgreeConfirmPopupViewController.swift; sourceTree = "<group>"; };
+		436AC5662DF080E8009462ED /* Capture_Shutter.WAV */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = Capture_Shutter.WAV; sourceTree = "<group>"; };
+		436AC5682DF13C0B009462ED /* LocalMediaWrapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalMediaWrapper.swift; sourceTree = "<group>"; };
+		436AC56A2DF1D5A6009462ED /* PlayViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayViewController.swift; sourceTree = "<group>"; };
+		436AC56D2DF469DD009462ED /* PCMDataPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PCMDataPlayer.swift; sourceTree = "<group>"; };
+		436AC56F2DF675B1009462ED /* FirmwareManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirmwareManager.swift; sourceTree = "<group>"; };
+		437958062DDF090400A7ADD3 /* SubModeCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubModeCell.swift; sourceTree = "<group>"; };
+		437958082DDF094200A7ADD3 /* CenterSnapFlowLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CenterSnapFlowLayout.swift; sourceTree = "<group>"; };
+		4379580A2DDF57D800A7ADD3 /* Extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extension.swift; sourceTree = "<group>"; };
+		4379580C2DE05BAB00A7ADD3 /* MediaViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaViewController.swift; sourceTree = "<group>"; };
+		4379580F2DE6A04300A7ADD3 /* MediaItemCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaItemCell.swift; sourceTree = "<group>"; };
+		437958112DE6A0AC00A7ADD3 /* MediaSectionCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaSectionCell.swift; sourceTree = "<group>"; };
+		43912B792DDD6870008C5373 /* Utility.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Utility.swift; sourceTree = "<group>"; };
+		439592EC2E1DF45D0084EEE8 /* ConnectingViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectingViewController.swift; sourceTree = "<group>"; };
+		439592EF2E1E08630084EEE8 /* AppButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppButton.swift; sourceTree = "<group>"; };
+		439592F12E1E0EAA0084EEE8 /* SearchingDeviceViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchingDeviceViewController.swift; sourceTree = "<group>"; };
+		43965BBB2DD484CB00E53998 /* Pretendard-Black.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Pretendard-Black.otf"; sourceTree = "<group>"; };
+		43965BBC2DD484CB00E53998 /* Pretendard-Bold.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Pretendard-Bold.otf"; sourceTree = "<group>"; };
+		43965BBD2DD484CB00E53998 /* Pretendard-ExtraBold.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Pretendard-ExtraBold.otf"; sourceTree = "<group>"; };
+		43965BBE2DD484CB00E53998 /* Pretendard-ExtraLight.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Pretendard-ExtraLight.otf"; sourceTree = "<group>"; };
+		43965BBF2DD484CB00E53998 /* Pretendard-Light.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Pretendard-Light.otf"; sourceTree = "<group>"; };
+		43965BC02DD484CB00E53998 /* Pretendard-Medium.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Pretendard-Medium.otf"; sourceTree = "<group>"; };
+		43965BC12DD484CB00E53998 /* Pretendard-Regular.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Pretendard-Regular.otf"; sourceTree = "<group>"; };
+		43965BC22DD484CB00E53998 /* Pretendard-SemiBold.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Pretendard-SemiBold.otf"; sourceTree = "<group>"; };
+		43965BC32DD484CB00E53998 /* Pretendard-Thin.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Pretendard-Thin.otf"; sourceTree = "<group>"; };
+		43965BCE2DD4862E00E53998 /* Fonts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Fonts.swift; sourceTree = "<group>"; };
+		439A2CF12E29E46E00C5B7EE /* DeviceCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceCell.swift; sourceTree = "<group>"; };
+		439A2CF32E29EE6200C5B7EE /* ConnectingPopupViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectingPopupViewController.swift; sourceTree = "<group>"; };
+		439A2CF62E29F40800C5B7EE /* ConnectionResultPopupViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionResultPopupViewController.swift; sourceTree = "<group>"; };
+		439A2CF82E30DFD300C5B7EE /* SetDeviceViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetDeviceViewController.swift; sourceTree = "<group>"; };
+		439A2CFA2E31C41900C5B7EE /* SetPasswordViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetPasswordViewController.swift; sourceTree = "<group>"; };
+		439A2CFC2E31DF3300C5B7EE /* CheckPasswordPopupViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckPasswordPopupViewController.swift; sourceTree = "<group>"; };
+		439A2D022E31E32800C5B7EE /* PasswordTextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PasswordTextField.swift; sourceTree = "<group>"; };
+		439F0EC42DFAF8D100253C37 /* md5.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = md5.h; sourceTree = "<group>"; };
+		439F0EC52DFAF8D100253C37 /* md5.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = md5.c; sourceTree = "<group>"; };
+		439F0EC72DFAFA7700253C37 /* FirmwareSplitter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = FirmwareSplitter.h; sourceTree = "<group>"; };
+		439F0ECA2DFB0AC600253C37 /* FirmwareSplitter.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = FirmwareSplitter.m; sourceTree = "<group>"; };
+		43ABE1D22DD56E620087DB3A /* DefaultDeviceCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DefaultDeviceCell.swift; sourceTree = "<group>"; };
+		43ABE1D42DD5898C0087DB3A /* EditDeviceCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditDeviceCell.swift; sourceTree = "<group>"; };
+		43ABE1D62DD726A80087DB3A /* RenameDeviceViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RenameDeviceViewController.swift; sourceTree = "<group>"; };
+		43ABE1D82DD74AA70087DB3A /* CommonConfirmPopupViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommonConfirmPopupViewController.swift; sourceTree = "<group>"; };
+		43ABE1E12DD75B110087DB3A /* DeviceSelectViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceSelectViewController.swift; sourceTree = "<group>"; };
+		43ABE1E32DD760270087DB3A /* DeviceModelCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceModelCell.swift; sourceTree = "<group>"; };
+		43AEDED52DD4D225007F09D5 /* DeviceListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceListViewController.swift; sourceTree = "<group>"; };
+		43AEDED72DD4D240007F09D5 /* SettingsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewController.swift; sourceTree = "<group>"; };
+		43AEDED92DD4D5CC007F09D5 /* SystemConfiguration.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SystemConfiguration.framework; path = System/Library/Frameworks/SystemConfiguration.framework; sourceTree = SDKROOT; };
+		43CA7AF52E42E4C10020CCB0 /* WebViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebViewController.swift; sourceTree = "<group>"; };
+		43E439302E0D4DF600D77FB5 /* LowBatteryPopupViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LowBatteryPopupViewController.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4361ABC02D4E277F00045CE9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				43AEDEDA2DD4D5CC007F09D5 /* SystemConfiguration.framework in Frameworks */,
+				4361AD9A2D5D813200045CE9 /* Photos.framework in Frameworks */,
+				4361AD982D5D80F600045CE9 /* libiconv.tbd in Frameworks */,
+				4361AD962D5D803A00045CE9 /* libz.tbd in Frameworks */,
+				4361AD942D5D3A8900045CE9 /* libbz2.tbd in Frameworks */,
+				4361AD922D5D3A4C00045CE9 /* CoreGraphics.framework in Frameworks */,
+				4361AD902D5D3A4000045CE9 /* CoreVideo.framework in Frameworks */,
+				434F73E42D7EDB4900221257 /* SKPhotoBrowser in Frameworks */,
+				4361AD8E2D5D3A3500045CE9 /* CoreMedia.framework in Frameworks */,
+				433E33EE2D79EB4700D54818 /* SKPhotoBrowser in Frameworks */,
+				4361AD8C2D5D3A2900045CE9 /* VideoToolbox.framework in Frameworks */,
+				4361AD8A2D5D39BF00045CE9 /* AudioToolbox.framework in Frameworks */,
+				4361AD882D5D39B600045CE9 /* AVFoundation.framework in Frameworks */,
+				4361ACFB2D4E527300045CE9 /* libavdevice.a in Frameworks */,
+				4361ACFE2D4E527300045CE9 /* libpanorama_vr_iPhoneOS.a in Frameworks */,
+				4361ACFD2D4E527300045CE9 /* libswscale.a in Frameworks */,
+				4361ACF82D4E527300045CE9 /* libavfilter.a in Frameworks */,
+				4361ACF72D4E527300045CE9 /* libavutil.a in Frameworks */,
+				434F73E82D7EDC8800221257 /* SKPhotoBrowser in Frameworks */,
+				4361ACF92D4E527300045CE9 /* libavcodec.a in Frameworks */,
+				4361ACFC2D4E527300045CE9 /* libswresample.a in Frameworks */,
+				4361ACFF2D4E527300045CE9 /* libreliant_iPhoneOS.a in Frameworks */,
+				4361AD002D4E527300045CE9 /* libcontrol_iPhoneOS.a in Frameworks */,
+				4361ACFA2D4E527300045CE9 /* libavformat.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4361ABD62D4E278200045CE9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4361ABE02D4E278200045CE9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		430F594A2E10D10C0035F76F /* ClearCache */ = {
+			isa = PBXGroup;
+			children = (
+				430F594B2E10D12E0035F76F /* ClearCacheViewController.swift */,
+			);
+			path = ClearCache;
+			sourceTree = "<group>";
+		};
+		430F594F2E10E5500035F76F /* HelpGuide */ = {
+			isa = PBXGroup;
+			children = (
+				430F59502E10E57C0035F76F /* HelpGuideViewController.swift */,
+				430F59652E1372E00035F76F /* PDFViewController.swift */,
+				43CA7AF52E42E4C10020CCB0 /* WebViewController.swift */,
+			);
+			path = HelpGuide;
+			sourceTree = "<group>";
+		};
+		430F59522E1218DB0035F76F /* DeviceSettings */ = {
+			isa = PBXGroup;
+			children = (
+				430F59622E12BB4F0035F76F /* SDCard */,
+				430F595F2E12BB150035F76F /* DeviceInfo */,
+				430F595A2E12BAAC0035F76F /* WiFi */,
+				430F59532E1218EA0035F76F /* DeviceSettingsViewController.swift */,
+			);
+			path = DeviceSettings;
+			sourceTree = "<group>";
+		};
+		430F59552E1224670035F76F /* Preference */ = {
+			isa = PBXGroup;
+			children = (
+				430F59562E12248C0035F76F /* PreferenceViewController.swift */,
+			);
+			path = Preference;
+			sourceTree = "<group>";
+		};
+		430F59592E12A19A0035F76F /* Selection */ = {
+			isa = PBXGroup;
+			children = (
+				430F59462E10C63D0035F76F /* SelectionCell.swift */,
+				430F59442E10C43E0035F76F /* SelectionViewController.swift */,
+			);
+			path = Selection;
+			sourceTree = "<group>";
+		};
+		430F595A2E12BAAC0035F76F /* WiFi */ = {
+			isa = PBXGroup;
+			children = (
+				430F595B2E12BACB0035F76F /* WiFiViewController.swift */,
+			);
+			path = WiFi;
+			sourceTree = "<group>";
+		};
+		430F595F2E12BB150035F76F /* DeviceInfo */ = {
+			isa = PBXGroup;
+			children = (
+				430F59602E12BB260035F76F /* DeviceInfoViewController.swift */,
+			);
+			path = DeviceInfo;
+			sourceTree = "<group>";
+		};
+		430F59622E12BB4F0035F76F /* SDCard */ = {
+			isa = PBXGroup;
+			children = (
+				430F59632E12BB560035F76F /* SDCardViewController.swift */,
+			);
+			path = SDCard;
+			sourceTree = "<group>";
+		};
+		430F596D2E1CC27F0035F76F /* Splash */ = {
+			isa = PBXGroup;
+			children = (
+				430F596E2E1CC29D0035F76F /* SplashViewController.swift */,
+			);
+			path = Splash;
+			sourceTree = "<group>";
+		};
+		430F59702E1CC9F10035F76F /* FirstUseUI */ = {
+			isa = PBXGroup;
+			children = (
+				430F59712E1CCA550035F76F /* Splash2ViewController.swift */,
+				430F59732E1CFF640035F76F /* PrivacyViewController.swift */,
+				430F59752E1D00250035F76F /* AllowAppViewController.swift */,
+			);
+			path = FirstUseUI;
+			sourceTree = "<group>";
+		};
+		4325009D2DDD5AE6003AF58C /* Preview */ = {
+			isa = PBXGroup;
+			children = (
+				437958082DDF094200A7ADD3 /* CenterSnapFlowLayout.swift */,
+				437958062DDF090400A7ADD3 /* SubModeCell.swift */,
+				4325009C2DDD5AE6003AF58C /* PreviewViewController.swift */,
+			);
+			path = Preview;
+			sourceTree = "<group>";
+		};
+		432A1CB22E35CE6300431DBF /* Database */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Database;
+			sourceTree = "<group>";
+		};
+		433330462E0CD81700C8FB44 /* FirmwareUpdate */ = {
+			isa = PBXGroup;
+			children = (
+				433330472E0CD8A600C8FB44 /* FirmwareUpdateViewController.swift */,
+			);
+			path = FirmwareUpdate;
+			sourceTree = "<group>";
+		};
+		4361ABBA2D4E277F00045CE9 = {
+			isa = PBXGroup;
+			children = (
+				4361ABF72D4E520600045CE9 /* Frameworks and Libraries */,
+				4361ABC52D4E277F00045CE9 /* SenaCamera */,
+				4361ABDC2D4E278200045CE9 /* SenaCameraTests */,
+				4361ABE62D4E278200045CE9 /* SenaCameraUITests */,
+				4361ABC42D4E277F00045CE9 /* Products */,
+				4361AD862D5D39B600045CE9 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		4361ABC42D4E277F00045CE9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4361ABC32D4E277F00045CE9 /* SenaCamera.app */,
+				4361ABD92D4E278200045CE9 /* SenaCameraTests.xctest */,
+				4361ABE32D4E278200045CE9 /* SenaCameraUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4361ABC52D4E277F00045CE9 /* SenaCamera */ = {
+			isa = PBXGroup;
+			children = (
+				432A1CBA2E39069500431DBF /* NetworkMonitor.swift */,
+				43965BBA2DD4849800E53998 /* SDK */,
+				43965BB82DD4840700E53998 /* NUI */,
+				4361AD152D4F16EA00045CE9 /* SenaCamera.entitlements */,
+				4361ABC62D4E277F00045CE9 /* AppDelegate.swift */,
+				4361ABCC2D4E277F00045CE9 /* Main.storyboard */,
+				4361AD012D4E5A4200045CE9 /* SDKImportHeader.h */,
+				4361ABC82D4E277F00045CE9 /* SceneDelegate.swift */,
+				4361ABCF2D4E278100045CE9 /* Assets.xcassets */,
+				4361ABD12D4E278100045CE9 /* LaunchScreen.storyboard */,
+				4361ABD42D4E278100045CE9 /* Info.plist */,
+			);
+			path = SenaCamera;
+			sourceTree = "<group>";
+		};
+		4361ABDC2D4E278200045CE9 /* SenaCameraTests */ = {
+			isa = PBXGroup;
+			children = (
+				4361ABDD2D4E278200045CE9 /* SenaCameraTests.swift */,
+			);
+			path = SenaCameraTests;
+			sourceTree = "<group>";
+		};
+		4361ABE62D4E278200045CE9 /* SenaCameraUITests */ = {
+			isa = PBXGroup;
+			children = (
+				4361ABE72D4E278200045CE9 /* SenaCameraUITests.swift */,
+				4361ABE92D4E278200045CE9 /* SenaCameraUITestsLaunchTests.swift */,
+			);
+			path = SenaCameraUITests;
+			sourceTree = "<group>";
+		};
+		4361ABF72D4E520600045CE9 /* Frameworks and Libraries */ = {
+			isa = PBXGroup;
+			children = (
+				4361ABF92D4E527300045CE9 /* IOS_V3.6.0.43 */,
+			);
+			path = "Frameworks and Libraries";
+			sourceTree = "<group>";
+		};
+		4361ABF92D4E527300045CE9 /* IOS_V3.6.0.43 */ = {
+			isa = PBXGroup;
+			children = (
+				4361ABFA2D4E527300045CE9 /* FFmpeg-iOS */,
+				4361AC7C2D4E527300045CE9 /* PancamSDK */,
+				4361ACB02D4E527300045CE9 /* ReliantSDK */,
+				4361ACD12D4E527300045CE9 /* ControlSDK */,
+			);
+			path = IOS_V3.6.0.43;
+			sourceTree = SOURCE_ROOT;
+		};
+		4361ABFA2D4E527300045CE9 /* FFmpeg-iOS */ = {
+			isa = PBXGroup;
+			children = (
+				4361ABFB2D4E527300045CE9 /* include */,
+				4361AC742D4E527300045CE9 /* lib */,
+			);
+			path = "FFmpeg-iOS";
+			sourceTree = "<group>";
+		};
+		4361ABFB2D4E527300045CE9 /* include */ = {
+			isa = PBXGroup;
+			children = (
+				4361ABFC2D4E527300045CE9 /* libavfilter */,
+				4361AC012D4E527300045CE9 /* libavutil */,
+				4361AC542D4E527300045CE9 /* libavdevice */,
+				4361AC572D4E527300045CE9 /* libavformat */,
+				4361AC5B2D4E527300045CE9 /* libswscale */,
+				4361AC5E2D4E527300045CE9 /* libavcodec */,
+				4361AC712D4E527300045CE9 /* libswresample */,
+			);
+			path = include;
+			sourceTree = "<group>";
+		};
+		4361ABFC2D4E527300045CE9 /* libavfilter */ = {
+			isa = PBXGroup;
+			children = (
+				4361ABFD2D4E527300045CE9 /* version.h */,
+				4361ABFE2D4E527300045CE9 /* buffersrc.h */,
+				4361ABFF2D4E527300045CE9 /* buffersink.h */,
+				4361AC002D4E527300045CE9 /* avfilter.h */,
+			);
+			path = libavfilter;
+			sourceTree = "<group>";
+		};
+		4361AC012D4E527300045CE9 /* libavutil */ = {
+			isa = PBXGroup;
+			children = (
+				4361AC022D4E527300045CE9 /* hwcontext.h */,
+				4361AC032D4E527300045CE9 /* time.h */,
+				4361AC042D4E527300045CE9 /* hwcontext_cuda.h */,
+				4361AC052D4E527300045CE9 /* intfloat.h */,
+				4361AC062D4E527300045CE9 /* error.h */,
+				4361AC072D4E527300045CE9 /* fifo.h */,
+				4361AC082D4E527300045CE9 /* blowfish.h */,
+				4361AC092D4E527300045CE9 /* hwcontext_mediacodec.h */,
+				4361AC0A2D4E527300045CE9 /* replaygain.h */,
+				4361AC0B2D4E527300045CE9 /* version.h */,
+				4361AC0C2D4E527300045CE9 /* murmur3.h */,
+				4361AC0D2D4E527300045CE9 /* stereo3d.h */,
+				4361AC0E2D4E527300045CE9 /* samplefmt.h */,
+				4361AC0F2D4E527300045CE9 /* pixdesc.h */,
+				4361AC102D4E527300045CE9 /* base64.h */,
+				4361AC112D4E527300045CE9 /* rational.h */,
+				4361AC122D4E527300045CE9 /* sha.h */,
+				4361AC132D4E527300045CE9 /* motion_vector.h */,
+				4361AC142D4E527300045CE9 /* avconfig.h */,
+				4361AC152D4E527300045CE9 /* lfg.h */,
+				4361AC162D4E527300045CE9 /* avutil.h */,
+				4361AC172D4E527300045CE9 /* xtea.h */,
+				4361AC182D4E527300045CE9 /* crc.h */,
+				4361AC192D4E527300045CE9 /* hwcontext_vdpau.h */,
+				4361AC1A2D4E527300045CE9 /* frame.h */,
+				4361AC1B2D4E527300045CE9 /* file.h */,
+				4361AC1C2D4E527300045CE9 /* md5.h */,
+				4361AC1D2D4E527300045CE9 /* cast5.h */,
+				4361AC1E2D4E527300045CE9 /* hwcontext_vaapi.h */,
+				4361AC1F2D4E527300045CE9 /* spherical.h */,
+				4361AC202D4E527300045CE9 /* ffversion.h */,
+				4361AC212D4E527300045CE9 /* audio_fifo.h */,
+				4361AC222D4E527300045CE9 /* tree.h */,
+				4361AC232D4E527300045CE9 /* threadmessage.h */,
+				4361AC242D4E527300045CE9 /* attributes.h */,
+				4361AC252D4E527300045CE9 /* adler32.h */,
+				4361AC262D4E527300045CE9 /* hwcontext_d3d11va.h */,
+				4361AC272D4E527300045CE9 /* timecode.h */,
+				4361AC282D4E527300045CE9 /* tx.h */,
+				4361AC292D4E527300045CE9 /* sha512.h */,
+				4361AC2A2D4E527300045CE9 /* hwcontext_dxva2.h */,
+				4361AC2B2D4E527300045CE9 /* display.h */,
+				4361AC2C2D4E527300045CE9 /* buffer.h */,
+				4361AC2D2D4E527300045CE9 /* camellia.h */,
+				4361AC2E2D4E527300045CE9 /* pixelutils.h */,
+				4361AC2F2D4E527300045CE9 /* hwcontext_drm.h */,
+				4361AC302D4E527300045CE9 /* common.h */,
+				4361AC312D4E527300045CE9 /* hmac.h */,
+				4361AC322D4E527300045CE9 /* eval.h */,
+				4361AC332D4E527300045CE9 /* dict.h */,
+				4361AC342D4E527300045CE9 /* random_seed.h */,
+				4361AC352D4E527300045CE9 /* opt.h */,
+				4361AC362D4E527300045CE9 /* mastering_display_metadata.h */,
+				4361AC372D4E527300045CE9 /* log.h */,
+				4361AC382D4E527300045CE9 /* aes.h */,
+				4361AC392D4E527300045CE9 /* macros.h */,
+				4361AC3A2D4E527300045CE9 /* bswap.h */,
+				4361AC3B2D4E527300045CE9 /* rc4.h */,
+				4361AC3C2D4E527300045CE9 /* tea.h */,
+				4361AC3D2D4E527300045CE9 /* cpu.h */,
+				4361AC3E2D4E527300045CE9 /* lzo.h */,
+				4361AC3F2D4E527300045CE9 /* des.h */,
+				4361AC402D4E527300045CE9 /* channel_layout.h */,
+				4361AC412D4E527300045CE9 /* encryption_info.h */,
+				4361AC422D4E527300045CE9 /* twofish.h */,
+				4361AC432D4E527300045CE9 /* imgutils.h */,
+				4361AC442D4E527300045CE9 /* hwcontext_videotoolbox.h */,
+				4361AC452D4E527300045CE9 /* mem.h */,
+				4361AC462D4E527300045CE9 /* parseutils.h */,
+				4361AC472D4E527300045CE9 /* ripemd.h */,
+				4361AC482D4E527300045CE9 /* bprint.h */,
+				4361AC492D4E527300045CE9 /* hdr_dynamic_metadata.h */,
+				4361AC4A2D4E527300045CE9 /* hwcontext_qsv.h */,
+				4361AC4B2D4E527300045CE9 /* pixfmt.h */,
+				4361AC4C2D4E527300045CE9 /* aes_ctr.h */,
+				4361AC4D2D4E527300045CE9 /* timestamp.h */,
+				4361AC4E2D4E527300045CE9 /* downmix_info.h */,
+				4361AC4F2D4E527300045CE9 /* avassert.h */,
+				4361AC502D4E527300045CE9 /* hash.h */,
+				4361AC512D4E527300045CE9 /* mathematics.h */,
+				4361AC522D4E527300045CE9 /* intreadwrite.h */,
+				4361AC532D4E527300045CE9 /* avstring.h */,
+			);
+			path = libavutil;
+			sourceTree = "<group>";
+		};
+		4361AC542D4E527300045CE9 /* libavdevice */ = {
+			isa = PBXGroup;
+			children = (
+				4361AC552D4E527300045CE9 /* version.h */,
+				4361AC562D4E527300045CE9 /* avdevice.h */,
+			);
+			path = libavdevice;
+			sourceTree = "<group>";
+		};
+		4361AC572D4E527300045CE9 /* libavformat */ = {
+			isa = PBXGroup;
+			children = (
+				4361AC582D4E527300045CE9 /* version.h */,
+				4361AC592D4E527300045CE9 /* avio.h */,
+				4361AC5A2D4E527300045CE9 /* avformat.h */,
+			);
+			path = libavformat;
+			sourceTree = "<group>";
+		};
+		4361AC5B2D4E527300045CE9 /* libswscale */ = {
+			isa = PBXGroup;
+			children = (
+				4361AC5C2D4E527300045CE9 /* version.h */,
+				4361AC5D2D4E527300045CE9 /* swscale.h */,
+			);
+			path = libswscale;
+			sourceTree = "<group>";
+		};
+		4361AC5E2D4E527300045CE9 /* libavcodec */ = {
+			isa = PBXGroup;
+			children = (
+				4361AC5F2D4E527300045CE9 /* adts_parser.h */,
+				4361AC602D4E527300045CE9 /* avcodec.h */,
+				4361AC612D4E527300045CE9 /* version.h */,
+				4361AC622D4E527300045CE9 /* vdpau.h */,
+				4361AC632D4E527300045CE9 /* qsv.h */,
+				4361AC642D4E527300045CE9 /* vaapi.h */,
+				4361AC652D4E527300045CE9 /* videotoolbox.h */,
+				4361AC662D4E527300045CE9 /* xvmc.h */,
+				4361AC672D4E527300045CE9 /* mediacodec.h */,
+				4361AC682D4E527300045CE9 /* d3d11va.h */,
+				4361AC692D4E527300045CE9 /* avfft.h */,
+				4361AC6A2D4E527300045CE9 /* jni.h */,
+				4361AC6B2D4E527300045CE9 /* dirac.h */,
+				4361AC6C2D4E527300045CE9 /* avdct.h */,
+				4361AC6D2D4E527300045CE9 /* ac3_parser.h */,
+				4361AC6E2D4E527300045CE9 /* vorbis_parser.h */,
+				4361AC6F2D4E527300045CE9 /* dxva2.h */,
+				4361AC702D4E527300045CE9 /* dv_profile.h */,
+			);
+			path = libavcodec;
+			sourceTree = "<group>";
+		};
+		4361AC712D4E527300045CE9 /* libswresample */ = {
+			isa = PBXGroup;
+			children = (
+				4361AC722D4E527300045CE9 /* version.h */,
+				4361AC732D4E527300045CE9 /* swresample.h */,
+			);
+			path = libswresample;
+			sourceTree = "<group>";
+		};
+		4361AC742D4E527300045CE9 /* lib */ = {
+			isa = PBXGroup;
+			children = (
+				4361AC752D4E527300045CE9 /* libavutil.a */,
+				4361AC762D4E527300045CE9 /* libavfilter.a */,
+				4361AC772D4E527300045CE9 /* libavcodec.a */,
+				4361AC782D4E527300045CE9 /* libavformat.a */,
+				4361AC792D4E527300045CE9 /* libavdevice.a */,
+				4361AC7A2D4E527300045CE9 /* libswresample.a */,
+				4361AC7B2D4E527300045CE9 /* libswscale.a */,
+			);
+			path = lib;
+			sourceTree = "<group>";
+		};
+		4361AC7C2D4E527300045CE9 /* PancamSDK */ = {
+			isa = PBXGroup;
+			children = (
+				4361AC7D2D4E527300045CE9 /* include */,
+				4361ACAE2D4E527300045CE9 /* lib */,
+			);
+			path = PancamSDK;
+			sourceTree = "<group>";
+		};
+		4361AC7D2D4E527300045CE9 /* include */ = {
+			isa = PBXGroup;
+			children = (
+				4361AC7E2D4E527300045CE9 /* ICatchPancamImage.h */,
+				4361AC7F2D4E527300045CE9 /* ICatchPancamLog.h */,
+				4361AC802D4E527300045CE9 /* ICatchIPancamImage.h */,
+				4361AC812D4E527300045CE9 /* ICatchIPancamPreview.h */,
+				4361AC822D4E527300045CE9 /* ICatchIPancamListener.h */,
+				4361AC832D4E527300045CE9 /* ICatchIPancamVideoPlayback.h */,
+				4361AC842D4E527300045CE9 /* stream */,
+				4361AC8B2D4E527300045CE9 /* ICatchIPancamRender.h */,
+				4361AC8C2D4E527300045CE9 /* ICatchIGLTypes.h */,
+				4361AC8D2D4E527300045CE9 /* surface */,
+				4361AC942D4E527300045CE9 /* type */,
+				4361ACA62D4E527300045CE9 /* ICatchPancamInfo.h */,
+				4361ACA72D4E527300045CE9 /* gl */,
+				4361ACAA2D4E527300045CE9 /* ICatchPancamSession.h */,
+				4361ACAB2D4E527300045CE9 /* ICatchIGLFunctions.h */,
+				4361ACAC2D4E527300045CE9 /* ICatchIPancamControl.h */,
+				4361ACAD2D4E527300045CE9 /* ICatchPancamConfig.h */,
+			);
+			path = include;
+			sourceTree = "<group>";
+		};
+		4361AC842D4E527300045CE9 /* stream */ = {
+			isa = PBXGroup;
+			children = (
+				4361AC852D4E527300045CE9 /* ICatchIStreamControl.h */,
+				4361AC862D4E527300045CE9 /* ICatchIStreamVideoDecoder.h */,
+				4361AC872D4E527300045CE9 /* ICatchIStreamProvider.h */,
+				4361AC882D4E527300045CE9 /* ICatchIStreamAudioDecoder.h */,
+				4361AC892D4E527300045CE9 /* ICatchIStreamPublish.h */,
+				4361AC8A2D4E527300045CE9 /* ICatchIStreamStablization.h */,
+			);
+			path = stream;
+			sourceTree = "<group>";
+		};
+		4361AC8D2D4E527300045CE9 /* surface */ = {
+			isa = PBXGroup;
+			children = (
+				4361AC8E2D4E527300045CE9 /* ICatchSurfaceContext.h */,
+				4361AC8F2D4E527300045CE9 /* ICatchSurfaceRender.h */,
+				4361AC902D4E527300045CE9 /* ICatchSurfaceContext_IOS.h */,
+				4361AC912D4E527300045CE9 /* ICatchSurfaceContext_WindowsEGL.h */,
+				4361AC922D4E527300045CE9 /* ICatchSurfaceContext_Android.h */,
+				4361AC932D4E527300045CE9 /* ICatchSurfaceContext_Windows.h */,
+			);
+			path = surface;
+			sourceTree = "<group>";
+		};
+		4361AC942D4E527300045CE9 /* type */ = {
+			isa = PBXGroup;
+			children = (
+				4361AC952D4E527300045CE9 /* ICatchGLColor.h */,
+				4361AC962D4E527300045CE9 /* CredentialSDK.h */,
+				4361AC972D4E527300045CE9 /* ICatchGLPanoramaType.h */,
+				4361AC982D4E527300045CE9 /* ICatchGLByteArray.h */,
+				4361AC992D4E527300045CE9 /* ICatchGLLogLevel.h */,
+				4361AC9A2D4E527300045CE9 /* ICatchGLDisplayPPI.h */,
+				4361AC9B2D4E527300045CE9 /* ICatchGLPoint.h */,
+				4361AC9C2D4E527300045CE9 /* ICatchGLEvent.h */,
+				4361AC9D2D4E527300045CE9 /* ICatchGLDepthImage.h */,
+				4361AC9E2D4E527300045CE9 /* ICatchGLVertexInfo.h */,
+				4361AC9F2D4E527300045CE9 /* ICatchGLImage.h */,
+				4361ACA02D4E527300045CE9 /* ICatchGLEventID.h */,
+				4361ACA12D4E527300045CE9 /* ICatchGLFloatArray.h */,
+				4361ACA22D4E527300045CE9 /* ICatchGLSurfaceType.h */,
+				4361ACA32D4E527300045CE9 /* ICatchGLLogType.h */,
+				4361ACA42D4E527300045CE9 /* ICatchGLStablizationInfo.h */,
+				4361ACA52D4E527300045CE9 /* ICatchGLRotation.h */,
+			);
+			path = type;
+			sourceTree = "<group>";
+		};
+		4361ACA72D4E527300045CE9 /* gl */ = {
+			isa = PBXGroup;
+			children = (
+				4361ACA82D4E527300045CE9 /* ICatchIPancamGLTransform.h */,
+				4361ACA92D4E527300045CE9 /* ICatchIPancamGL.h */,
+			);
+			path = gl;
+			sourceTree = "<group>";
+		};
+		4361ACAE2D4E527300045CE9 /* lib */ = {
+			isa = PBXGroup;
+			children = (
+				4361ACAF2D4E527300045CE9 /* libpanorama_vr_iPhoneOS.a */,
+			);
+			path = lib;
+			sourceTree = "<group>";
+		};
+		4361ACB02D4E527300045CE9 /* ReliantSDK */ = {
+			isa = PBXGroup;
+			children = (
+				4361ACB12D4E527300045CE9 /* include */,
+				4361ACCF2D4E527300045CE9 /* lib */,
+			);
+			path = ReliantSDK;
+			sourceTree = "<group>";
+		};
+		4361ACB12D4E527300045CE9 /* include */ = {
+			isa = PBXGroup;
+			children = (
+				4361ACB22D4E527300045CE9 /* type */,
+				4361ACCD2D4E527300045CE9 /* WindowsApi.h */,
+				4361ACCE2D4E527300045CE9 /* ICatchReliant_version.h */,
+			);
+			path = include;
+			sourceTree = "<group>";
+		};
+		4361ACB22D4E527300045CE9 /* type */ = {
+			isa = PBXGroup;
+			children = (
+				4361ACB32D4E527300045CE9 /* ICatchVideoFormat.h */,
+				4361ACB42D4E527300045CE9 /* ICatchJPEGStreamParam.h */,
+				4361ACB52D4E527300045CE9 /* ICatchRect.h */,
+				4361ACB62D4E527300045CE9 /* ICatchStreamParam.h */,
+				4361ACB72D4E527300045CE9 /* transport */,
+				4361ACC12D4E527300045CE9 /* ICatchError.h */,
+				4361ACC22D4E527300045CE9 /* ICatchGyroInfo.h */,
+				4361ACC32D4E527300045CE9 /* ICatchFrameBuffer.h */,
+				4361ACC42D4E527300045CE9 /* ICatchJPEGStreamParamWithPort.h */,
+				4361ACC52D4E527300045CE9 /* ICatchH264StreamParam.h */,
+				4361ACC62D4E527300045CE9 /* ICatchAudioFormat.h */,
+				4361ACC72D4E527300045CE9 /* ICatchFileType.h */,
+				4361ACC82D4E527300045CE9 /* ICatchCodec.h */,
+				4361ACC92D4E527300045CE9 /* ICatchImageSize.h */,
+				4361ACCA2D4E527300045CE9 /* ICatchExtensionInfo.h */,
+				4361ACCB2D4E527300045CE9 /* ICatchFile.h */,
+				4361ACCC2D4E527300045CE9 /* ICatchTransportType.h */,
+			);
+			path = type;
+			sourceTree = "<group>";
+		};
+		4361ACB72D4E527300045CE9 /* transport */ = {
+			isa = PBXGroup;
+			children = (
+				4361ACB82D4E527300045CE9 /* ICatchITransport.h */,
+				4361ACB92D4E527300045CE9 /* ICatchUVCIsoTransport.h */,
+				4361ACBA2D4E527300045CE9 /* ICatchDshowTransport.h */,
+				4361ACBB2D4E527300045CE9 /* ICatchUVCDepthTransport.h */,
+				4361ACBC2D4E527300045CE9 /* ICatchDepthNetTransportLogger.h */,
+				4361ACBD2D4E527300045CE9 /* ICatchUsbScsiTransport.h */,
+				4361ACBE2D4E527300045CE9 /* ICatchUVCBulkTransport.h */,
+				4361ACBF2D4E527300045CE9 /* ICatchINETTransport.h */,
+				4361ACC02D4E527300045CE9 /* ICatchDepthNetTransport.h */,
+			);
+			path = transport;
+			sourceTree = "<group>";
+		};
+		4361ACCF2D4E527300045CE9 /* lib */ = {
+			isa = PBXGroup;
+			children = (
+				4361ACD02D4E527300045CE9 /* libreliant_iPhoneOS.a */,
+			);
+			path = lib;
+			sourceTree = "<group>";
+		};
+		4361ACD12D4E527300045CE9 /* ControlSDK */ = {
+			isa = PBXGroup;
+			children = (
+				4361ACD22D4E527300045CE9 /* include */,
+				4361ACF52D4E527300045CE9 /* lib */,
+			);
+			path = ControlSDK;
+			sourceTree = "<group>";
+		};
+		4361ACD22D4E527300045CE9 /* include */ = {
+			isa = PBXGroup;
+			children = (
+				4361ACD32D4E527300045CE9 /* ICatchICameraListener.h */,
+				4361ACD42D4E527300045CE9 /* ICatchCameraControl.h */,
+				4361ACD52D4E527300045CE9 /* ICatchCameraState.h */,
+				4361ACD62D4E527300045CE9 /* ICatchCameraProperty.h */,
+				4361ACD72D4E527300045CE9 /* ICatchCameraSession.h */,
+				4361ACD82D4E527300045CE9 /* ICatchCameraInfo.h */,
+				4361ACD92D4E527300045CE9 /* type */,
+				4361ACF02D4E527300045CE9 /* ICatchCameraPlayback.h */,
+				4361ACF12D4E527300045CE9 /* ICatchCameraAssist.h */,
+				4361ACF22D4E527300045CE9 /* ICatchCameraConfig.h */,
+				4361ACF32D4E527300045CE9 /* ICatchCameraLog.h */,
+				4361ACF42D4E527300045CE9 /* ICatchCameraUtil.h */,
+			);
+			path = include;
+			sourceTree = "<group>";
+		};
+		4361ACD92D4E527300045CE9 /* type */ = {
+			isa = PBXGroup;
+			children = (
+				4361ACDA2D4E527300045CE9 /* ICatchCamWhiteBalance.h */,
+				4361ACDB2D4E527300045CE9 /* ICatchCamWifiMode.h */,
+				4361ACDC2D4E527300045CE9 /* ICatchCamVideoSize.h */,
+				4361ACDD2D4E527300045CE9 /* ICatchCamSensorCount.h */,
+				4361ACDE2D4E527300045CE9 /* ICatchCamPropDataType.h */,
+				4361ACDF2D4E527300045CE9 /* ICatchCamEvent.h */,
+				4361ACE02D4E527300045CE9 /* ICatchCamLightFrequency.h */,
+				4361ACE12D4E527300045CE9 /* ICatchCamError.h */,
+				4361ACE22D4E527300045CE9 /* ICatchCamLogType.h */,
+				4361ACE32D4E527300045CE9 /* ICatchCamPropFormFlag.h */,
+				4361ACE42D4E527300045CE9 /* ICatchCamPreviewMode.h */,
+				4361ACE52D4E527300045CE9 /* ICatchCamLogLevel.h */,
+				4361ACE62D4E527300045CE9 /* ICatchCamFeatureID.h */,
+				4361ACE72D4E527300045CE9 /* ICatchCamVideoRecordStatus.h */,
+				4361ACE82D4E527300045CE9 /* ICatchCamFileFormat.h */,
+				4361ACE92D4E527300045CE9 /* ICatchCamDateStamp.h */,
+				4361ACEA2D4E527300045CE9 /* ICatchCamProperty.h */,
+				4361ACEB2D4E527300045CE9 /* ICatchCamListFileFilter.h */,
+				4361ACEC2D4E527300045CE9 /* ICatchCamBurstNumber.h */,
+				4361ACED2D4E527300045CE9 /* ICatchCamCaptureDelay.h */,
+				4361ACEE2D4E527300045CE9 /* ICatchCamEventID.h */,
+				4361ACEF2D4E527300045CE9 /* ICatchCamMode.h */,
+			);
+			path = type;
+			sourceTree = "<group>";
+		};
+		4361ACF52D4E527300045CE9 /* lib */ = {
+			isa = PBXGroup;
+			children = (
+				4361ACF62D4E527300045CE9 /* libcontrol_iPhoneOS.a */,
+			);
+			path = lib;
+			sourceTree = "<group>";
+		};
+		4361AD1C2D55A01100045CE9 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				439F0EC72DFAFA7700253C37 /* FirmwareSplitter.h */,
+				439F0ECA2DFB0AC600253C37 /* FirmwareSplitter.m */,
+				439F0EC42DFAF8D100253C37 /* md5.h */,
+				439F0EC52DFAF8D100253C37 /* md5.c */,
+				432906A92DABC9F200BD9C69 /* PCMDataPlayer.h */,
+				432906AA2DABC9F200BD9C69 /* PCMDataPlayer.mm */,
+				4361AD812D5D2EC200045CE9 /* WifiCamStaticData.h */,
+				4361AD822D5D2EC200045CE9 /* WifiCamStaticData.m */,
+				4361AD7E2D5D284D00045CE9 /* H264StreamParameter.cpp */,
+				4361AD7F2D5D284D00045CE9 /* H264StreamParameter.h */,
+				4361AD7B2D5D280A00045CE9 /* CRawImageUtil.h */,
+				4361AD7C2D5D280A00045CE9 /* CRawImageUtil.m */,
+				4361AD772D5D272E00045CE9 /* SDKPrivate.h */,
+				4361AD742D5D270A00045CE9 /* PanCamSDK.h */,
+				4361AD752D5D270B00045CE9 /* PanCamSDK.m */,
+				4361AD212D5C9DF800045CE9 /* ICatchtekReliant.h */,
+				4361AD202D5C9DD300045CE9 /* ICatchtekControl.h */,
+				4361AD1D2D55A2C200045CE9 /* SDKBridge.m */,
+				4361AD1F2D55A2EB00045CE9 /* SDKBridge.h */,
+				4361AD222D5CA99400045CE9 /* SDKBridgeWrapper.mm */,
+				4361AD242D5CA9CB00045CE9 /* SDKBridgeWrapper.h */,
+				4361AD9B2D5E27DA00045CE9 /* ControlWrapper.h */,
+				4361AD9C2D5E27F300045CE9 /* ControlWrapper.mm */,
+				433E33E22D78C83A00D54818 /* SettingsWrapper.h */,
+				433E33E32D78C83A00D54818 /* SettingsWrapper.mm */,
+				433E33E72D7996C300D54818 /* MediaWrapper.h */,
+				433E33E82D7996C300D54818 /* MediaWrapper.mm */,
+			);
+			name = Data;
+			sourceTree = "<group>";
+		};
+		4361AD272D5D0A8300045CE9 /* Control */ = {
+			isa = PBXGroup;
+			children = (
+				4361AD632D5D200F00045CE9 /* WifiCamActionControl.h */,
+				4361AD602D5D200F00045CE9 /* WifiCamActionControl.m */,
+				4361AD662D5D200F00045CE9 /* WifiCamFileControl.h */,
+				4361AD622D5D200F00045CE9 /* WifiCamFileControl.m */,
+				4361AD5F2D5D200E00045CE9 /* WifiCamPlaybackControl.h */,
+				4361AD612D5D200F00045CE9 /* WifiCamPlaybackControl.m */,
+				4361AD652D5D200F00045CE9 /* WifiCamPropertyControl.h */,
+				4361AD642D5D200F00045CE9 /* WifiCamPropertyControl.m */,
+				4361AD592D5D1BE000045CE9 /* WifiCamCommonControl.h */,
+				4361AD5A2D5D1BE000045CE9 /* WifiCamCommonControl.m */,
+				4361AD352D5D161D00045CE9 /* WifiCamControl.h */,
+				4361AD362D5D161E00045CE9 /* WifiCamControl.m */,
+			);
+			name = Control;
+			sourceTree = "<group>";
+		};
+		4361AD2A2D5D0BFE00045CE9 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				4361ADA22D5E35AB00045CE9 /* WifiCamEvent.h */,
+				4361ADA12D5E35AB00045CE9 /* WifiCamEvent.m */,
+				4361AD9F2D5E357D00045CE9 /* StreamSDKEventListener.cpp */,
+				4361AD9E2D5E357D00045CE9 /* StreamSDKEventListener.hpp */,
+				433E33DC2D7840A800D54818 /* WifiCamSDKEventListener.h */,
+				433E33DD2D7840A800D54818 /* WifiCamSDKEventListener.cpp */,
+				4361AD722D5D25A300045CE9 /* WifiCamAVData.h */,
+				4361AD712D5D25A300045CE9 /* WifiCamAVData.m */,
+				4361AD6E2D5D256F00045CE9 /* WifiCamAlertTable.h */,
+				4361AD6F2D5D256F00045CE9 /* WifiCamAlertTable.m */,
+				4361AD6B2D5D208500045CE9 /* WifiCamCollectionViewSelectedCellTable.h */,
+				4361AD6C2D5D208500045CE9 /* WifiCamCollectionViewSelectedCellTable.m */,
+				4361AD5C2D5D1DF000045CE9 /* WifiCamObserver.h */,
+				4361AD5D2D5D1DF000045CE9 /* WifiCamObserver.m */,
+				4361AD542D5D1A6D00045CE9 /* WifiCamFileTable.h */,
+				4361AD532D5D1A6D00045CE9 /* WifiCamFileTable.m */,
+				4361AD502D5D19E400045CE9 /* WifiCamPhotoGallery.h */,
+				4361AD512D5D19E400045CE9 /* WifiCamPhotoGallery.m */,
+				4361AD4E2D5D186400045CE9 /* WifiCam.h */,
+				4361AD4D2D5D186400045CE9 /* WifiCam.m */,
+				4361AD4B2D5D179E00045CE9 /* WifiCamManager.h */,
+				4361AD4A2D5D179E00045CE9 /* WifiCamManager.m */,
+				4361AD482D5D16B700045CE9 /* WifiCamCamera.h */,
+				4361AD472D5D16B700045CE9 /* WifiCamCamera.m */,
+				4361AD562D5D1BA700045CE9 /* WifiCamControlCenter.h */,
+				4361AD572D5D1BA700045CE9 /* WifiCamControlCenter.m */,
+				4361AD792D5D276200045CE9 /* StreamObserver.h */,
+				4361AD782D5D276200045CE9 /* StreamObserver.m */,
+				433E33EF2D7AE4AD00D54818 /* ICatchFilesListViewModel.h */,
+				433E33F02D7AE4AD00D54818 /* ICatchFilesListViewModel.m */,
+				433E33F22D7AE51C00D54818 /* ICatchFileTable.h */,
+				433E33F32D7AE51C00D54818 /* ICatchFileTable.m */,
+				433E33F42D7AE51C00D54818 /* ICatchFileInfo.h */,
+				433E33F52D7AE51C00D54818 /* ICatchFileInfo.m */,
+				433E33F62D7AE51C00D54818 /* ICatchFileGroup.h */,
+				433E33F72D7AE51C00D54818 /* ICatchFileGroup.m */,
+				433E33F82D7AE51C00D54818 /* ICatchFileFilter.h */,
+				433E33F92D7AE51C00D54818 /* ICatchFileFilter.m */,
+			);
+			name = Model;
+			sourceTree = "<group>";
+		};
+		4361AD842D5D309600045CE9 /* Misc */ = {
+			isa = PBXGroup;
+			children = (
+				4361AD852D5D30AB00045CE9 /* UtilsMacro.h */,
+				433E33DF2D78682E00D54818 /* Tool.h */,
+				433E33E02D78682E00D54818 /* Tool.m */,
+			);
+			name = Misc;
+			sourceTree = "<group>";
+		};
+		4361AD862D5D39B600045CE9 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				43AEDED92DD4D5CC007F09D5 /* SystemConfiguration.framework */,
+				4361AD992D5D813100045CE9 /* Photos.framework */,
+				4361AD972D5D80F600045CE9 /* libiconv.tbd */,
+				4361AD952D5D803A00045CE9 /* libz.tbd */,
+				4361AD932D5D3A8900045CE9 /* libbz2.tbd */,
+				4361AD912D5D3A4C00045CE9 /* CoreGraphics.framework */,
+				4361AD8F2D5D3A4000045CE9 /* CoreVideo.framework */,
+				4361AD8D2D5D3A3500045CE9 /* CoreMedia.framework */,
+				4361AD8B2D5D3A2900045CE9 /* VideoToolbox.framework */,
+				4361AD892D5D39BE00045CE9 /* AudioToolbox.framework */,
+				4361AD872D5D39B600045CE9 /* AVFoundation.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		436AC5652DF080DB009462ED /* Sound */ = {
+			isa = PBXGroup;
+			children = (
+				436AC5662DF080E8009462ED /* Capture_Shutter.WAV */,
+			);
+			path = Sound;
+			sourceTree = "<group>";
+		};
+		436AC56B2DF1D5A6009462ED /* Play */ = {
+			isa = PBXGroup;
+			children = (
+				436AC56A2DF1D5A6009462ED /* PlayViewController.swift */,
+				436AC56D2DF469DD009462ED /* PCMDataPlayer.swift */,
+			);
+			path = Play;
+			sourceTree = "<group>";
+		};
+		4379580D2DE05BAB00A7ADD3 /* Media */ = {
+			isa = PBXGroup;
+			children = (
+				437958112DE6A0AC00A7ADD3 /* MediaSectionCell.swift */,
+				4379580F2DE6A04300A7ADD3 /* MediaItemCell.swift */,
+				4379580C2DE05BAB00A7ADD3 /* MediaViewController.swift */,
+			);
+			path = Media;
+			sourceTree = "<group>";
+		};
+		43912B782DDD6867008C5373 /* Utility */ = {
+			isa = PBXGroup;
+			children = (
+				432A1CBD2E39143500431DBF /* DeviceManager.swift */,
+				4379580A2DDF57D800A7ADD3 /* Extension.swift */,
+				432BEB2B2E039B7300CF21D9 /* DeviceCommandManager.swift */,
+				432BEB292E03973B00CF21D9 /* BluetoothManager.swift */,
+				436AC56F2DF675B1009462ED /* FirmwareManager.swift */,
+				43912B792DDD6870008C5373 /* Utility.swift */,
+				436AC5682DF13C0B009462ED /* LocalMediaWrapper.swift */,
+			);
+			path = Utility;
+			sourceTree = "<group>";
+		};
+		439592EB2E1D2A6F0084EEE8 /* ConnectDevice */ = {
+			isa = PBXGroup;
+			children = (
+				439A2CF02E29E46400C5B7EE /* CustomCell */,
+				439592EC2E1DF45D0084EEE8 /* ConnectingViewController.swift */,
+				432A1CA62E32319200431DBF /* ForgotPasswordViewController.swift */,
+				432A1CAC2E331A3800431DBF /* HowToConnect1ViewController.swift */,
+				432A1CB02E35C93400431DBF /* HowToConnect2ViewController.swift */,
+				439A2CF82E30DFD300C5B7EE /* SetDeviceViewController.swift */,
+				432A1CAA2E330E3F00431DBF /* EditDeviceNameViewController.swift */,
+				439A2CFA2E31C41900C5B7EE /* SetPasswordViewController.swift */,
+				432A1CA82E3263B400431DBF /* ChangePasswordViewController.swift */,
+				439592F12E1E0EAA0084EEE8 /* SearchingDeviceViewController.swift */,
+			);
+			path = ConnectDevice;
+			sourceTree = "<group>";
+		};
+		439592EE2E1E08530084EEE8 /* Component */ = {
+			isa = PBXGroup;
+			children = (
+				432A1CC12E3A193900431DBF /* LoadingBarView.swift */,
+				432A1CBF2E39A33D00431DBF /* TooltipView.swift */,
+				432A1CAE2E3332AF00431DBF /* MainTopBar.swift */,
+				439A2D022E31E32800C5B7EE /* PasswordTextField.swift */,
+				439592EF2E1E08630084EEE8 /* AppButton.swift */,
+			);
+			path = Component;
+			sourceTree = "<group>";
+		};
+		43965BB82DD4840700E53998 /* NUI */ = {
+			isa = PBXGroup;
+			children = (
+				43ABE1DB2DD75A110087DB3A /* UI */,
+				43ABE1DA2DD759EB0087DB3A /* Res */,
+			);
+			path = NUI;
+			sourceTree = "<group>";
+		};
+		43965BB92DD4847F00E53998 /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				43965BBB2DD484CB00E53998 /* Pretendard-Black.otf */,
+				43965BBC2DD484CB00E53998 /* Pretendard-Bold.otf */,
+				43965BBD2DD484CB00E53998 /* Pretendard-ExtraBold.otf */,
+				43965BBE2DD484CB00E53998 /* Pretendard-ExtraLight.otf */,
+				43965BBF2DD484CB00E53998 /* Pretendard-Light.otf */,
+				43965BC02DD484CB00E53998 /* Pretendard-Medium.otf */,
+				43965BC12DD484CB00E53998 /* Pretendard-Regular.otf */,
+				43965BC22DD484CB00E53998 /* Pretendard-SemiBold.otf */,
+				43965BC32DD484CB00E53998 /* Pretendard-Thin.otf */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+		43965BBA2DD4849800E53998 /* SDK */ = {
+			isa = PBXGroup;
+			children = (
+				4361AD842D5D309600045CE9 /* Misc */,
+				4361AD2A2D5D0BFE00045CE9 /* Model */,
+				4361AD272D5D0A8300045CE9 /* Control */,
+				4361AD1C2D55A01100045CE9 /* Data */,
+			);
+			path = SDK;
+			sourceTree = "<group>";
+		};
+		439A2CF02E29E46400C5B7EE /* CustomCell */ = {
+			isa = PBXGroup;
+			children = (
+				439A2CF12E29E46E00C5B7EE /* DeviceCell.swift */,
+			);
+			path = CustomCell;
+			sourceTree = "<group>";
+		};
+		439A2CF52E29F39F00C5B7EE /* Connecting */ = {
+			isa = PBXGroup;
+			children = (
+				439A2CF32E29EE6200C5B7EE /* ConnectingPopupViewController.swift */,
+				439A2CF62E29F40800C5B7EE /* ConnectionResultPopupViewController.swift */,
+				432A1CB82E38F39D00431DBF /* ConnectedPopupViewController.swift */,
+				439A2CFC2E31DF3300C5B7EE /* CheckPasswordPopupViewController.swift */,
+			);
+			path = Connecting;
+			sourceTree = "<group>";
+		};
+		43ABE1DA2DD759EB0087DB3A /* Res */ = {
+			isa = PBXGroup;
+			children = (
+				432A1CB22E35CE6300431DBF /* Database */,
+				436AC5652DF080DB009462ED /* Sound */,
+				43965BCE2DD4862E00E53998 /* Fonts.swift */,
+				43965BB92DD4847F00E53998 /* Fonts */,
+			);
+			path = Res;
+			sourceTree = "<group>";
+		};
+		43ABE1DB2DD75A110087DB3A /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				439592EE2E1E08530084EEE8 /* Component */,
+				439592EB2E1D2A6F0084EEE8 /* ConnectDevice */,
+				430F59702E1CC9F10035F76F /* FirstUseUI */,
+				430F596D2E1CC27F0035F76F /* Splash */,
+				430F59552E1224670035F76F /* Preference */,
+				43ABE1E02DD75A930087DB3A /* Popup */,
+				43912B782DDD6867008C5373 /* Utility */,
+				43ABE1DE2DD75A560087DB3A /* Settings */,
+				436AC56B2DF1D5A6009462ED /* Play */,
+				4379580D2DE05BAB00A7ADD3 /* Media */,
+				4325009D2DDD5AE6003AF58C /* Preview */,
+				43ABE1DD2DD75A3E0087DB3A /* DeviceList */,
+				43ABE1DC2DD75A210087DB3A /* Home */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		43ABE1DC2DD75A210087DB3A /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				4361ABCA2D4E277F00045CE9 /* HomeViewController.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		43ABE1DD2DD75A3E0087DB3A /* DeviceList */ = {
+			isa = PBXGroup;
+			children = (
+				43ABE1DF2DD75A740087DB3A /* CustomDeviceCell */,
+				43AEDED52DD4D225007F09D5 /* DeviceListViewController.swift */,
+				43ABE1E12DD75B110087DB3A /* DeviceSelectViewController.swift */,
+			);
+			path = DeviceList;
+			sourceTree = "<group>";
+		};
+		43ABE1DE2DD75A560087DB3A /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				430F59592E12A19A0035F76F /* Selection */,
+				430F59522E1218DB0035F76F /* DeviceSettings */,
+				430F594F2E10E5500035F76F /* HelpGuide */,
+				430F594A2E10D10C0035F76F /* ClearCache */,
+				433330462E0CD81700C8FB44 /* FirmwareUpdate */,
+				4351059C2E0A3BC10000A6F6 /* SettingsItemCell.swift */,
+				43AEDED72DD4D240007F09D5 /* SettingsViewController.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		43ABE1DF2DD75A740087DB3A /* CustomDeviceCell */ = {
+			isa = PBXGroup;
+			children = (
+				43ABE1E32DD760270087DB3A /* DeviceModelCell.swift */,
+				43ABE1D22DD56E620087DB3A /* DefaultDeviceCell.swift */,
+				43ABE1D42DD5898C0087DB3A /* EditDeviceCell.swift */,
+			);
+			path = CustomDeviceCell;
+			sourceTree = "<group>";
+		};
+		43ABE1E02DD75A930087DB3A /* Popup */ = {
+			isa = PBXGroup;
+			children = (
+				439A2CF52E29F39F00C5B7EE /* Connecting */,
+				430F594D2E10D84B0035F76F /* CommonOnBtnPopupViewController.swift */,
+				43ABE1D62DD726A80087DB3A /* RenameDeviceViewController.swift */,
+				43ABE1D82DD74AA70087DB3A /* CommonConfirmPopupViewController.swift */,
+				432BEB2D2E04E79000CF21D9 /* FirmwareUpdatePopupViewController.swift */,
+				43E439302E0D4DF600D77FB5 /* LowBatteryPopupViewController.swift */,
+				436AC5632DE93745009462ED /* AgreeConfirmPopupViewController.swift */,
+				436AC55E2DE7406B009462ED /* SavingPopupViewController.swift */,
+				436AC5602DE757DA009462ED /* DeletingPopupViewController.swift */,
+			);
+			path = Popup;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4361ABC22D4E277F00045CE9 /* SenaCamera */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4361ABED2D4E278200045CE9 /* Build configuration list for PBXNativeTarget "SenaCamera" */;
+			buildPhases = (
+				4361ABBF2D4E277F00045CE9 /* Sources */,
+				4361ABC02D4E277F00045CE9 /* Frameworks */,
+				4361ABC12D4E277F00045CE9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SenaCamera;
+			productName = SenaCamera;
+			productReference = 4361ABC32D4E277F00045CE9 /* SenaCamera.app */;
+			productType = "com.apple.product-type.application";
+		};
+		4361ABD82D4E278200045CE9 /* SenaCameraTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4361ABF02D4E278200045CE9 /* Build configuration list for PBXNativeTarget "SenaCameraTests" */;
+			buildPhases = (
+				4361ABD52D4E278200045CE9 /* Sources */,
+				4361ABD62D4E278200045CE9 /* Frameworks */,
+				4361ABD72D4E278200045CE9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4361ABDB2D4E278200045CE9 /* PBXTargetDependency */,
+			);
+			name = SenaCameraTests;
+			productName = SenaCameraTests;
+			productReference = 4361ABD92D4E278200045CE9 /* SenaCameraTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		4361ABE22D4E278200045CE9 /* SenaCameraUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4361ABF32D4E278200045CE9 /* Build configuration list for PBXNativeTarget "SenaCameraUITests" */;
+			buildPhases = (
+				4361ABDF2D4E278200045CE9 /* Sources */,
+				4361ABE02D4E278200045CE9 /* Frameworks */,
+				4361ABE12D4E278200045CE9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4361ABE52D4E278200045CE9 /* PBXTargetDependency */,
+			);
+			name = SenaCameraUITests;
+			productName = SenaCameraUITests;
+			productReference = 4361ABE32D4E278200045CE9 /* SenaCameraUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4361ABBB2D4E277F00045CE9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					4361ABC22D4E277F00045CE9 = {
+						CreatedOnToolsVersion = 15.2;
+					};
+					4361ABD82D4E278200045CE9 = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = 4361ABC22D4E277F00045CE9;
+					};
+					4361ABE22D4E278200045CE9 = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = 4361ABC22D4E277F00045CE9;
+					};
+				};
+			};
+			buildConfigurationList = 4361ABBE2D4E277F00045CE9 /* Build configuration list for PBXProject "SenaCamera" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 4361ABBA2D4E277F00045CE9;
+			packageReferences = (
+				434F73E62D7EDC8800221257 /* XCLocalSwiftPackageReference "SKPhotoBrowser" */,
+			);
+			productRefGroup = 4361ABC42D4E277F00045CE9 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4361ABC22D4E277F00045CE9 /* SenaCamera */,
+				4361ABD82D4E278200045CE9 /* SenaCameraTests */,
+				4361ABE22D4E278200045CE9 /* SenaCameraUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4361ABC12D4E277F00045CE9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4361ABD32D4E278100045CE9 /* LaunchScreen.storyboard in Resources */,
+				4361ABD02D4E278100045CE9 /* Assets.xcassets in Resources */,
+				436AC5672DF080E8009462ED /* Capture_Shutter.WAV in Resources */,
+				43965BC42DD484CB00E53998 /* Pretendard-ExtraLight.otf in Resources */,
+				43965BC52DD484CB00E53998 /* Pretendard-ExtraBold.otf in Resources */,
+				43965BC62DD484CB00E53998 /* Pretendard-Medium.otf in Resources */,
+				43965BC72DD484CB00E53998 /* Pretendard-Bold.otf in Resources */,
+				43965BC82DD484CB00E53998 /* Pretendard-SemiBold.otf in Resources */,
+				43965BC92DD484CB00E53998 /* Pretendard-Black.otf in Resources */,
+				43965BCA2DD484CB00E53998 /* Pretendard-Thin.otf in Resources */,
+				43965BCB2DD484CB00E53998 /* Pretendard-Regular.otf in Resources */,
+				43965BCC2DD484CB00E53998 /* Pretendard-Light.otf in Resources */,
+				4361ABCE2D4E277F00045CE9 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4361ABD72D4E278200045CE9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4361ABE12D4E278200045CE9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4361ABBF2D4E277F00045CE9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4379580B2DDF57E400A7ADD3 /* Extension.swift in Sources */,
+				439A2CF92E30DFD300C5B7EE /* SetDeviceViewController.swift in Sources */,
+				432A1CC02E39A33E00431DBF /* TooltipView.swift in Sources */,
+				43ABE1E22DD75B110087DB3A /* DeviceSelectViewController.swift in Sources */,
+				437958122DE6A0AE00A7ADD3 /* MediaSectionCell.swift in Sources */,
+				43ABE1E42DD7602E0087DB3A /* DeviceModelCell.swift in Sources */,
+				439A2CFD2E31DF3300C5B7EE /* CheckPasswordPopupViewController.swift in Sources */,
+				4361AD672D5D201000045CE9 /* WifiCamActionControl.m in Sources */,
+				430F59742E1CFF640035F76F /* PrivacyViewController.swift in Sources */,
+				4361AD4F2D5D186500045CE9 /* WifiCam.m in Sources */,
+				430F59572E12248C0035F76F /* PreferenceViewController.swift in Sources */,
+				432A1CBB2E39069700431DBF /* NetworkMonitor.swift in Sources */,
+				4361AD762D5D270B00045CE9 /* PanCamSDK.m in Sources */,
+				4361AD552D5D1A6D00045CE9 /* WifiCamFileTable.m in Sources */,
+				4361AD522D5D19E400045CE9 /* WifiCamPhotoGallery.m in Sources */,
+				4361AD802D5D284D00045CE9 /* H264StreamParameter.cpp in Sources */,
+				432A1CA92E3263B400431DBF /* ChangePasswordViewController.swift in Sources */,
+				4361AD702D5D256F00045CE9 /* WifiCamAlertTable.m in Sources */,
+				432BEB2C2E039B7400CF21D9 /* DeviceCommandManager.swift in Sources */,
+				4361AD7D2D5D280A00045CE9 /* CRawImageUtil.m in Sources */,
+				437958092DDF094300A7ADD3 /* CenterSnapFlowLayout.swift in Sources */,
+				439A2D032E31E32C00C5B7EE /* PasswordTextField.swift in Sources */,
+				432A1CA72E32319200431DBF /* ForgotPasswordViewController.swift in Sources */,
+				43912B7A2DDD6875008C5373 /* Utility.swift in Sources */,
+				4361AD6A2D5D201000045CE9 /* WifiCamPropertyControl.m in Sources */,
+				43ABE1D52DD589940087DB3A /* EditDeviceCell.swift in Sources */,
+				4361AD692D5D201000045CE9 /* WifiCamFileControl.m in Sources */,
+				43ABE1D32DD56E6C0087DB3A /* DefaultDeviceCell.swift in Sources */,
+				430F596F2E1CC29F0035F76F /* SplashViewController.swift in Sources */,
+				432A1CB92E38F39D00431DBF /* ConnectedPopupViewController.swift in Sources */,
+				432BEB2A2E03973E00CF21D9 /* BluetoothManager.swift in Sources */,
+				4361AD5E2D5D1DF100045CE9 /* WifiCamObserver.m in Sources */,
+				4361ADA32D5E35AB00045CE9 /* WifiCamEvent.m in Sources */,
+				43965BCF2DD4863200E53998 /* Fonts.swift in Sources */,
+				433330482E0CD8A600C8FB44 /* FirmwareUpdateViewController.swift in Sources */,
+				43AEDED82DD4D240007F09D5 /* SettingsViewController.swift in Sources */,
+				436AC5692DF13C0B009462ED /* LocalMediaWrapper.swift in Sources */,
+				4361AD682D5D201000045CE9 /* WifiCamPlaybackControl.m in Sources */,
+				4361AD492D5D16B700045CE9 /* WifiCamCamera.m in Sources */,
+				4361AD1E2D55A2C200045CE9 /* SDKBridge.m in Sources */,
+				433E33E42D78C83A00D54818 /* SettingsWrapper.mm in Sources */,
+				433E33E12D78682E00D54818 /* Tool.m in Sources */,
+				436AC56C2DF1D5A6009462ED /* PlayViewController.swift in Sources */,
+				439592ED2E1DF45D0084EEE8 /* ConnectingViewController.swift in Sources */,
+				433E33DE2D7840A800D54818 /* WifiCamSDKEventListener.cpp in Sources */,
+				436AC5702DF675B4009462ED /* FirmwareManager.swift in Sources */,
+				4361AD732D5D25A300045CE9 /* WifiCamAVData.m in Sources */,
+				43ABE1D92DD74AA90087DB3A /* CommonConfirmPopupViewController.swift in Sources */,
+				4361ADA02D5E357D00045CE9 /* StreamSDKEventListener.cpp in Sources */,
+				4351059D2E0A3BC30000A6F6 /* SettingsItemCell.swift in Sources */,
+				432906AB2DABC9F200BD9C69 /* PCMDataPlayer.mm in Sources */,
+				430F59452E10C4480035F76F /* SelectionViewController.swift in Sources */,
+				432A1CBE2E39143700431DBF /* DeviceManager.swift in Sources */,
+				433E33E92D7996C300D54818 /* MediaWrapper.mm in Sources */,
+				430F59642E12BB560035F76F /* SDCardViewController.swift in Sources */,
+				4361AD232D5CA99400045CE9 /* SDKBridgeWrapper.mm in Sources */,
+				430F594C2E10D12F0035F76F /* ClearCacheViewController.swift in Sources */,
+				4325009E2DDD5AE6003AF58C /* PreviewViewController.swift in Sources */,
+				43AEDED62DD4D228007F09D5 /* DeviceListViewController.swift in Sources */,
+				439A2CF42E29EE6200C5B7EE /* ConnectingPopupViewController.swift in Sources */,
+				432A1CAD2E331A3800431DBF /* HowToConnect1ViewController.swift in Sources */,
+				4361ABCB2D4E277F00045CE9 /* HomeViewController.swift in Sources */,
+				430F594E2E10D8710035F76F /* CommonOnBtnPopupViewController.swift in Sources */,
+				4361ABC72D4E277F00045CE9 /* AppDelegate.swift in Sources */,
+				4361AD582D5D1BA700045CE9 /* WifiCamControlCenter.m in Sources */,
+				4361AD372D5D161E00045CE9 /* WifiCamControl.m in Sources */,
+				439592F02E1E08690084EEE8 /* AppButton.swift in Sources */,
+				432A1CAF2E3332B800431DBF /* MainTopBar.swift in Sources */,
+				436AC5642DE93745009462ED /* AgreeConfirmPopupViewController.swift in Sources */,
+				439F0ECB2DFB0ACA00253C37 /* FirmwareSplitter.m in Sources */,
+				4361AD5B2D5D1BE000045CE9 /* WifiCamCommonControl.m in Sources */,
+				436AC55F2DE7406B009462ED /* SavingPopupViewController.swift in Sources */,
+				439F0EC62DFAF8D100253C37 /* md5.c in Sources */,
+				436AC56E2DF469DD009462ED /* PCMDataPlayer.swift in Sources */,
+				433E33F12D7AE4AD00D54818 /* ICatchFilesListViewModel.m in Sources */,
+				4361AD832D5D2EC300045CE9 /* WifiCamStaticData.m in Sources */,
+				43ABE1D72DD726AA0087DB3A /* RenameDeviceViewController.swift in Sources */,
+				430F59542E1218EA0035F76F /* DeviceSettingsViewController.swift in Sources */,
+				439A2CF22E29E46F00C5B7EE /* DeviceCell.swift in Sources */,
+				430F59512E10E57C0035F76F /* HelpGuideViewController.swift in Sources */,
+				432A1CC22E3A193B00431DBF /* LoadingBarView.swift in Sources */,
+				4361AD6D2D5D208500045CE9 /* WifiCamCollectionViewSelectedCellTable.m in Sources */,
+				432BEB2E2E04E79000CF21D9 /* FirmwareUpdatePopupViewController.swift in Sources */,
+				43CA7AF62E42E4C10020CCB0 /* WebViewController.swift in Sources */,
+				433E33FA2D7AE51C00D54818 /* ICatchFileFilter.m in Sources */,
+				433E33FB2D7AE51C00D54818 /* ICatchFileGroup.m in Sources */,
+				430F59612E12BB260035F76F /* DeviceInfoViewController.swift in Sources */,
+				433E33FC2D7AE51C00D54818 /* ICatchFileInfo.m in Sources */,
+				437958072DDF090500A7ADD3 /* SubModeCell.swift in Sources */,
+				430F595C2E12BACB0035F76F /* WiFiViewController.swift in Sources */,
+				439A2CF72E29F40800C5B7EE /* ConnectionResultPopupViewController.swift in Sources */,
+				432A1CAB2E330E3F00431DBF /* EditDeviceNameViewController.swift in Sources */,
+				433E33FD2D7AE51C00D54818 /* ICatchFileTable.m in Sources */,
+				4361ABC92D4E277F00045CE9 /* SceneDelegate.swift in Sources */,
+				439A2CFB2E31C41900C5B7EE /* SetPasswordViewController.swift in Sources */,
+				430F59472E10C63F0035F76F /* SelectionCell.swift in Sources */,
+				430F59722E1CCA550035F76F /* Splash2ViewController.swift in Sources */,
+				432A1CB12E35C93400431DBF /* HowToConnect2ViewController.swift in Sources */,
+				430F59762E1D00250035F76F /* AllowAppViewController.swift in Sources */,
+				4361AD7A2D5D276200045CE9 /* StreamObserver.m in Sources */,
+				436AC5612DE757DA009462ED /* DeletingPopupViewController.swift in Sources */,
+				437958102DE6A04500A7ADD3 /* MediaItemCell.swift in Sources */,
+				4361AD4C2D5D179E00045CE9 /* WifiCamManager.m in Sources */,
+				4361AD9D2D5E27F300045CE9 /* ControlWrapper.mm in Sources */,
+				439592F22E1E0EAA0084EEE8 /* SearchingDeviceViewController.swift in Sources */,
+				4379580E2DE05BAB00A7ADD3 /* MediaViewController.swift in Sources */,
+				430F59662E1372E00035F76F /* PDFViewController.swift in Sources */,
+				43E439312E0D4DF600D77FB5 /* LowBatteryPopupViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4361ABD52D4E278200045CE9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4361ABDE2D4E278200045CE9 /* SenaCameraTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4361ABDF2D4E278200045CE9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4361ABEA2D4E278200045CE9 /* SenaCameraUITestsLaunchTests.swift in Sources */,
+				4361ABE82D4E278200045CE9 /* SenaCameraUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4361ABDB2D4E278200045CE9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4361ABC22D4E277F00045CE9 /* SenaCamera */;
+			targetProxy = 4361ABDA2D4E278200045CE9 /* PBXContainerItemProxy */;
+		};
+		4361ABE52D4E278200045CE9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4361ABC22D4E277F00045CE9 /* SenaCamera */;
+			targetProxy = 4361ABE42D4E278200045CE9 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		4361ABCC2D4E277F00045CE9 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				4361ABCD2D4E277F00045CE9 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		4361ABD12D4E278100045CE9 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				4361ABD22D4E278100045CE9 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		4361ABEB2D4E278200045CE9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.6;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		4361ABEC2D4E278200045CE9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.6;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		4361ABEE2D4E278200045CE9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_CXX_STANDARD_LIBRARY_HARDENING = fast;
+				CODE_SIGN_ENTITLEMENTS = SenaCamera/SenaCamera.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 5;
+				DEVELOPMENT_TEAM = CU2566PLSN;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_INPUT_FILETYPE = sourcecode.cpp.objcpp;
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(PROJECT_DIR)/IOS_V3.6.0.43/FFmpeg-iOS/include",
+					"$(PROJECT_DIR)/IOS_V3.6.0.43/PancamSDK/include",
+					"$(PROJECT_DIR)/IOS_V3.6.0.43/ReliantSDK/include",
+					"$(PROJECT_DIR)/IOS_V3.6.0.43/ControlSDK/include",
+				);
+				INFOPLIST_FILE = SenaCamera/Info.plist;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "This allows the app to connect to your camera using Bluetooth for device setup and Wi-Fi configuration.";
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need access to your camera to display and capture camera stream from your SENA device.";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "This allows the app to access your SENA camera through the local network to stream video and manage settings.";
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "This allows the app to read camera's Wi-Fi name, and use it to remember your camera setup for the next use.";
+				INFOPLIST_KEY_NSLocationAlwaysUsageDescription = "This allows the app to read camera's Wi-Fi name, and use it to remember your camera setup for the next use.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "This allows the app to read camera's Wi-Fi name, and use it to remember your camera setup for the next use.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "We need permission to add media to your library.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "We need access to save photos and videos to your library.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIRequiredDeviceCapabilities = "bluetooth-le wifi";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/IOS_V3.6.0.43/FFmpeg-iOS/lib",
+					"$(PROJECT_DIR)/IOS_V3.6.0.43/PancamSDK/lib",
+					"$(PROJECT_DIR)/IOS_V3.6.0.43/ReliantSDK/lib",
+					"$(PROJECT_DIR)/IOS_V3.6.0.43/ControlSDK/lib",
+				);
+				MARKETING_VERSION = 1.12;
+				OTHER_LDFLAGS = (
+					"-ObjC",
+					"-lstdc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sena.camera;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "$(PROJECT_DIR/)SenaCamera/SDKImportHeader.h";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				USER_HEADER_SEARCH_PATHS = (
+					"$(PROJECT_DIR)/IOS_V3.6.0.43/FFmpeg-iOS/include",
+					"$(PROJECT_DIR)/IOS_V3.6.0.43/PancamSDK/include",
+					"$(PROJECT_DIR)/IOS_V3.6.0.43/ReliantSDK/include",
+					"$(PROJECT_DIR)/IOS_V3.6.0.43/ControlSDK/include",
+				);
+			};
+			name = Debug;
+		};
+		4361ABEF2D4E278200045CE9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SenaCamera/SenaCamera.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 5;
+				DEVELOPMENT_TEAM = CU2566PLSN;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_INPUT_FILETYPE = sourcecode.cpp.objcpp;
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(PROJECT_DIR)/IOS_V3.6.0.43/FFmpeg-iOS/include",
+					"$(PROJECT_DIR)/IOS_V3.6.0.43/PancamSDK/include",
+					"$(PROJECT_DIR)/IOS_V3.6.0.43/ReliantSDK/include",
+					"$(PROJECT_DIR)/IOS_V3.6.0.43/ControlSDK/include",
+				);
+				INFOPLIST_FILE = SenaCamera/Info.plist;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "This allows the app to connect to your camera using Bluetooth for device setup and Wi-Fi configuration.";
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need access to your camera to display and capture camera stream from your SENA device.";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "This allows the app to access your SENA camera through the local network to stream video and manage settings.";
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "This allows the app to read camera's Wi-Fi name, and use it to remember your camera setup for the next use.";
+				INFOPLIST_KEY_NSLocationAlwaysUsageDescription = "This allows the app to read camera's Wi-Fi name, and use it to remember your camera setup for the next use.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "This allows the app to read camera's Wi-Fi name, and use it to remember your camera setup for the next use.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "We need permission to add media to your library.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "We need access to save photos and videos to your library.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIRequiredDeviceCapabilities = "bluetooth-le wifi";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/IOS_V3.6.0.43/FFmpeg-iOS/lib",
+					"$(PROJECT_DIR)/IOS_V3.6.0.43/PancamSDK/lib",
+					"$(PROJECT_DIR)/IOS_V3.6.0.43/ReliantSDK/lib",
+					"$(PROJECT_DIR)/IOS_V3.6.0.43/ControlSDK/lib",
+				);
+				MARKETING_VERSION = 1.12;
+				OTHER_LDFLAGS = (
+					"-ObjC",
+					"-lstdc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sena.camera;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "$(PROJECT_DIR/)SenaCamera/SDKImportHeader.h";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				USER_HEADER_SEARCH_PATHS = (
+					"$(PROJECT_DIR)/IOS_V3.6.0.43/FFmpeg-iOS/include",
+					"$(PROJECT_DIR)/IOS_V3.6.0.43/PancamSDK/include",
+					"$(PROJECT_DIR)/IOS_V3.6.0.43/ReliantSDK/include",
+					"$(PROJECT_DIR)/IOS_V3.6.0.43/ControlSDK/include",
+				);
+			};
+			name = Release;
+		};
+		4361ABF12D4E278200045CE9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QQUNS9DQ96;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mrttech.camera.SenaCameraTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SenaCamera.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SenaCamera";
+			};
+			name = Debug;
+		};
+		4361ABF22D4E278200045CE9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QQUNS9DQ96;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mrttech.camera.SenaCameraTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SenaCamera.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SenaCamera";
+			};
+			name = Release;
+		};
+		4361ABF42D4E278200045CE9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QQUNS9DQ96;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mrttech.camera.SenaCameraUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = SenaCamera;
+			};
+			name = Debug;
+		};
+		4361ABF52D4E278200045CE9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QQUNS9DQ96;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mrttech.camera.SenaCameraUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = SenaCamera;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4361ABBE2D4E277F00045CE9 /* Build configuration list for PBXProject "SenaCamera" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4361ABEB2D4E278200045CE9 /* Debug */,
+				4361ABEC2D4E278200045CE9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4361ABED2D4E278200045CE9 /* Build configuration list for PBXNativeTarget "SenaCamera" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4361ABEE2D4E278200045CE9 /* Debug */,
+				4361ABEF2D4E278200045CE9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4361ABF02D4E278200045CE9 /* Build configuration list for PBXNativeTarget "SenaCameraTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4361ABF12D4E278200045CE9 /* Debug */,
+				4361ABF22D4E278200045CE9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4361ABF32D4E278200045CE9 /* Build configuration list for PBXNativeTarget "SenaCameraUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4361ABF42D4E278200045CE9 /* Debug */,
+				4361ABF52D4E278200045CE9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		434F73E62D7EDC8800221257 /* XCLocalSwiftPackageReference "SKPhotoBrowser" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = SKPhotoBrowser;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		433E33EC2D79EA2900D54818 /* XCRemoteSwiftPackageReference "SKPhotoBrowser" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/suzuki-0000/SKPhotoBrowser.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 7.1.0;
+			};
+		};
+		434F73E22D7EDB4900221257 /* XCRemoteSwiftPackageReference "SKPhotoBrowser" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/suzuki-0000/SKPhotoBrowser.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 7.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		433E33ED2D79EB4700D54818 /* SKPhotoBrowser */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 433E33EC2D79EA2900D54818 /* XCRemoteSwiftPackageReference "SKPhotoBrowser" */;
+			productName = SKPhotoBrowser;
+		};
+		434F73E32D7EDB4900221257 /* SKPhotoBrowser */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 434F73E22D7EDB4900221257 /* XCRemoteSwiftPackageReference "SKPhotoBrowser" */;
+			productName = SKPhotoBrowser;
+		};
+		434F73E72D7EDC8800221257 /* SKPhotoBrowser */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SKPhotoBrowser;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 4361ABBB2D4E277F00045CE9 /* Project object */;
+}

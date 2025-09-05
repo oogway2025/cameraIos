@@ -1,0 +1,1218 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="spB-JD-M9c">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Splash2 View Controller-->
+        <scene sceneID="asT-OW-8sf">
+            <objects>
+                <viewController id="g2c-Ya-nw5" customClass="Splash2ViewController" customModule="SenaCamera" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="7qb-Rf-dPU">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="ZIH-KG-Zze"/>
+                        <color key="backgroundColor" name="GrayBackground"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="XVc-PL-L8W"/>
+                    <connections>
+                        <segue destination="OyJ-OB-3UV" kind="presentation" identifier="toPrivacy" modalPresentationStyle="fullScreen" modalTransitionStyle="crossDissolve" id="NcK-je-O5v"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="zfA-UJ-nEx" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-4809" y="-790"/>
+        </scene>
+        <!--Splash View Controller-->
+        <scene sceneID="EcU-1H-5QG">
+            <objects>
+                <viewController id="spB-JD-M9c" customClass="SplashViewController" customModule="SenaCamera" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Kg1-3j-WES">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="ANH-Ir-HLJ"/>
+                        <color key="backgroundColor" name="GrayBackground"/>
+                    </view>
+                    <connections>
+                        <segue destination="nm5-ry-z06" kind="presentation" identifier="toMain" modalPresentationStyle="fullScreen" modalTransitionStyle="crossDissolve" id="XEX-FZ-NNq"/>
+                        <segue destination="g2c-Ya-nw5" kind="presentation" identifier="toSplash2" modalPresentationStyle="fullScreen" modalTransitionStyle="crossDissolve" id="M93-2V-g1V"/>
+                        <segue destination="f5d-AK-PYt" kind="presentation" identifier="toAllowApp" modalPresentationStyle="fullScreen" modalTransitionStyle="crossDissolve" id="Oef-HO-cfC"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="WS1-Tk-zcs" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-3387" y="200"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="12E-DL-Um0">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="nm5-ry-z06" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationItem key="navigationItem" id="Nf9-yW-9GO"/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="nYI-CR-BA8">
+                        <rect key="frame" x="0.0" y="59" width="393" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="BYZ-38-t0r" kind="relationship" relationship="rootViewController" id="fp4-Vl-PfP"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="fLy-Xh-45q" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-1247" y="200"/>
+        </scene>
+        <!--Home View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController storyboardIdentifier="HomeVC" id="BYZ-38-t0r" customClass="HomeViewController" customModule="SenaCamera" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="hYH-gW-eQy">
+                                <rect key="frame" x="16" y="76" width="40" height="40"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" image="ic_common_list_nor"/>
+                                <connections>
+                                    <action selector="onDeviceList:" destination="BYZ-38-t0r" eventType="touchUpInside" id="TbF-2J-Bbv"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="YsB-w6-DQN">
+                                <rect key="frame" x="337" y="76" width="40" height="40"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" image="ic_common_setting_nor"/>
+                                <connections>
+                                    <action selector="onSetting:" destination="BYZ-38-t0r" eventType="touchUpInside" id="YCg-N9-zHU"/>
+                                </connections>
+                            </button>
+                            <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="ehB-TX-t5F">
+                                <rect key="frame" x="16" y="140" width="361" height="515"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="v1.0" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="HeL-7Q-boF">
+                                        <rect key="frame" x="32" y="32" width="50" height="27"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                        <color key="textColor" name="Gray100"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Not Connected" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="VZv-F9-Qj1">
+                                        <rect key="frame" x="32" y="32" width="150" height="27"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                        <color key="textColor" name="Gray100"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="ic_home_disconnected" translatesAutoresizingMaskIntoConstraints="NO" id="dsF-PP-wz7">
+                                        <rect key="frame" x="305" y="30" width="32" height="32"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                    </imageView>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="ic_home_battery100" translatesAutoresizingMaskIntoConstraints="NO" id="Uql-i4-OLh">
+                                        <rect key="frame" x="259" y="30" width="32" height="32"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                    </imageView>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="100%" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="j3v-QE-jT5">
+                                        <rect key="frame" x="293" y="35" width="44" height="20"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="img_device_prism2" translatesAutoresizingMaskIntoConstraints="NO" id="ddg-q8-Q8x">
+                                        <rect key="frame" x="53" y="159" width="250" height="250"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                    </imageView>
+                                    <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="SkH-3e-rS9">
+                                        <rect key="frame" x="24" y="427" width="313" height="64"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                        <color key="backgroundColor" name="PrimaryDefault"/>
+                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="15"/>
+                                        <color key="tintColor" name="Gray900"/>
+                                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                        <state key="normal" title="Preview"/>
+                                        <connections>
+                                            <action selector="onPreview:" destination="BYZ-38-t0r" eventType="touchUpInside" id="E3e-7O-l96"/>
+                                        </connections>
+                                    </button>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="TopLeft" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Prism2" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Swj-52-AFP" customClass="TopAlignedLabel" customModule="SenaCamera" customModuleProvider="target">
+                                        <rect key="frame" x="32" y="88" width="219" height="72"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="ic_common_sdcard" translatesAutoresizingMaskIntoConstraints="NO" id="M6D-tf-ph9">
+                                        <rect key="frame" x="219" y="30" width="32" height="32"/>
+                                        <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                    </imageView>
+                                </subviews>
+                                <color key="backgroundColor" name="Gray850"/>
+                            </view>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="iku-g8-4QF">
+                                <rect key="frame" x="83" y="708" width="56" height="56"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" image="ic_home_media_nor"/>
+                                <connections>
+                                    <action selector="onMedia:" destination="BYZ-38-t0r" eventType="touchUpInside" id="jki-kk-OdZ"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="xOP-6r-qWJ">
+                                <rect key="frame" x="254" y="708" width="56" height="56"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" image="ic_home_parameters_nor"/>
+                                <connections>
+                                    <action selector="onPreference:" destination="BYZ-38-t0r" eventType="touchUpInside" id="qbb-bZ-SD6"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Media" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="QuB-yN-66l">
+                                <rect key="frame" x="71" y="772" width="80" height="37"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <color key="textColor" name="Gray100"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Preference" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="1cl-UH-wXv">
+                                <rect key="frame" x="223" y="772" width="118" height="37"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <color key="textColor" name="Gray100"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="dns-DO-XKR"/>
+                        <color key="backgroundColor" name="GrayBackground"/>
+                    </view>
+                    <navigationItem key="navigationItem" largeTitleDisplayMode="never" id="Zdw-XM-8eh"/>
+                    <connections>
+                        <outlet property="btnPreference" destination="xOP-6r-qWJ" id="WZs-pS-lOx"/>
+                        <outlet property="btnPreview" destination="SkH-3e-rS9" id="Phs-Ha-dQY"/>
+                        <outlet property="imgBattery" destination="Uql-i4-OLh" id="brf-P7-H4Z"/>
+                        <outlet property="imgDevice" destination="ddg-q8-Q8x" id="uLk-Gt-ZS5"/>
+                        <outlet property="imgNotConnected" destination="dsF-PP-wz7" id="xcG-BB-gCY"/>
+                        <outlet property="imgSD" destination="M6D-tf-ph9" id="XLH-na-Xo0"/>
+                        <outlet property="labelBatteryPercentage" destination="j3v-QE-jT5" id="Pi2-pK-wgl"/>
+                        <outlet property="labelDeviceName" destination="Swj-52-AFP" id="zOF-fb-GHT"/>
+                        <outlet property="labelMedia" destination="QuB-yN-66l" id="r4i-kM-rmV"/>
+                        <outlet property="labelNotConnected" destination="VZv-F9-Qj1" id="Fo6-0e-kGo"/>
+                        <outlet property="labelPreference" destination="1cl-UH-wXv" id="qAe-sf-yUq"/>
+                        <outlet property="labelVersion" destination="HeL-7Q-boF" id="cWX-du-BEC"/>
+                        <outlet property="viewInfo" destination="ehB-TX-t5F" id="00m-ZD-W6Z"/>
+                        <segue destination="Spa-mJ-fEB" kind="show" identifier="toSettings" id="yzQ-ke-AN5"/>
+                        <segue destination="3Ae-Je-5SW" kind="show" identifier="toDeviceList" id="wVd-x5-kcW"/>
+                        <segue destination="HaY-dT-uF1" kind="show" identifier="toPreview" id="KAz-WY-DSs"/>
+                        <segue destination="ETn-1A-eWy" kind="show" identifier="toMedia" id="Rmi-Az-lBe"/>
+                        <segue destination="znG-r4-3fT" kind="show" identifier="toFirmwareUpdate" id="69b-sn-6uV"/>
+                        <segue destination="4wY-VU-YRz" kind="show" identifier="toPreference" id="ju5-IF-e2F"/>
+                        <segue destination="NO8-Fy-jsI" kind="show" identifier="toPDF" id="7To-Md-rbf"/>
+                        <segue destination="rla-Wu-wGO" kind="show" identifier="toHowToConnect" id="iXh-8N-772"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-306" y="200"/>
+        </scene>
+        <!--Device List View Controller-->
+        <scene sceneID="FVd-NH-SUz">
+            <objects>
+                <viewController id="3Ae-Je-5SW" customClass="DeviceListViewController" customModule="SenaCamera" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="cYA-vZ-zpe">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="KHs-hz-SCB">
+                                <rect key="frame" x="16" y="76" width="40" height="40"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" image="ic_common_back_nor"/>
+                                <connections>
+                                    <action selector="onBack:" destination="3Ae-Je-5SW" eventType="touchUpInside" id="bdD-2t-uc1"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="My Devices" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="moW-PU-OM1">
+                                <rect key="frame" x="129" y="76" width="135" height="40"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="CUy-2q-bof">
+                                <rect key="frame" x="272" y="76" width="105" height="40"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Edit"/>
+                                <connections>
+                                    <action selector="onEdit:" destination="3Ae-Je-5SW" eventType="touchUpInside" id="YRR-lK-gag"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="GyJ-Lp-Lif"/>
+                        <color key="backgroundColor" name="GrayBackground"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="Tw8-d0-eyv"/>
+                    <connections>
+                        <outlet property="btnEdit" destination="CUy-2q-bof" id="nXZ-Tf-wBQ"/>
+                        <outlet property="labelTitle" destination="moW-PU-OM1" id="rPL-d9-co4"/>
+                        <segue destination="3i3-I6-dyl" kind="show" identifier="toDeviceSelect" id="Cop-kA-m2J"/>
+                        <segue destination="b5T-8E-NPt" kind="presentation" identifier="toConnecting" modalPresentationStyle="fullScreen" modalTransitionStyle="crossDissolve" id="rap-W7-cvn"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="GJV-go-YDl" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-392" y="-735"/>
+        </scene>
+        <!--Settings View Controller-->
+        <scene sceneID="X7w-BM-HYy">
+            <objects>
+                <viewController id="Spa-mJ-fEB" customClass="SettingsViewController" customModule="SenaCamera" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="Gv9-d8-ae1">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="SgD-sY-reX">
+                                <rect key="frame" x="16" y="76" width="40" height="40"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" image="ic_common_back_nor"/>
+                                <connections>
+                                    <action selector="onBack:" destination="Spa-mJ-fEB" eventType="touchUpInside" id="GWC-Hp-taI"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Settings" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="nFj-gJ-X97">
+                                <rect key="frame" x="129" y="76" width="135" height="40"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="xMO-ps-ca2"/>
+                        <color key="backgroundColor" name="GrayBackground"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="eKl-9g-zkD"/>
+                    <connections>
+                        <outlet property="titleLabel" destination="nFj-gJ-X97" id="RSW-te-oxM"/>
+                        <segue destination="rwg-Xv-LPK" kind="show" identifier="toClearCache" id="JKO-aE-3VF"/>
+                        <segue destination="Pr0-lI-Pge" kind="show" identifier="toHelpGuide" id="49Z-Gb-5Ig"/>
+                        <segue destination="35t-wj-jNa" kind="show" identifier="toDeviceSettings" id="U4z-kb-2CI"/>
+                        <segue destination="znG-r4-3fT" kind="show" identifier="toFirmwareUpdate" id="yea-HD-iBX"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="bmJ-wx-UYT" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2799.2366412213742" y="-1218.3098591549297"/>
+        </scene>
+        <!--Device Select View Controller-->
+        <scene sceneID="GDO-dU-Fit">
+            <objects>
+                <viewController id="3i3-I6-dyl" customClass="DeviceSelectViewController" customModule="SenaCamera" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="4Gc-Cq-9bC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="w9n-Yq-F03">
+                                <rect key="frame" x="16" y="76" width="40" height="40"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" image="ic_common_back_nor"/>
+                                <connections>
+                                    <action selector="onBack:" destination="3i3-I6-dyl" eventType="touchUpInside" id="T8Q-eg-2tW"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Device" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="7xl-PD-i2o">
+                                <rect key="frame" x="129" y="76" width="135" height="40"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="aux-ru-GxX"/>
+                        <color key="backgroundColor" name="GrayBackground"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="TX0-ce-Mcp"/>
+                    <connections>
+                        <outlet property="labelTitle" destination="7xl-PD-i2o" id="2mL-hf-0iy"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="3oR-ay-6HH" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="595" y="-735"/>
+        </scene>
+        <!--Preview View Controller-->
+        <scene sceneID="eme-Hs-Dxq">
+            <objects>
+                <viewController id="HaY-dT-uF1" customClass="PreviewViewController" customModule="SenaCamera" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="YTS-jh-EjE">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="rTD-ZX-mZR">
+                                <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" name="GrayBackground"/>
+                            </view>
+                            <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="wg1-Xf-e2n">
+                                <rect key="frame" x="0.0" y="0.0" width="393" height="106"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" name="GrayBackground"/>
+                            </view>
+                            <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="sHh-Yr-bUi">
+                                <rect key="frame" x="0.0" y="746" width="393" height="106"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" name="GrayBackground"/>
+                            </view>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="nHx-Pi-JqE">
+                                <rect key="frame" x="16" y="76" width="40" height="40"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" image="ic_common_close_nor"/>
+                                <connections>
+                                    <action selector="onBack:" destination="HaY-dT-uF1" eventType="touchUpInside" id="IxC-Gl-YcJ"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" id="y9w-Xc-oyQ">
+                                <rect key="frame" x="124" y="76" width="144" height="40"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <gestureRecognizers/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" image="ic_preview_mode_toggle_photo_default"/>
+                                <connections>
+                                    <outletCollection property="gestureRecognizers" destination="EfB-ec-rv8" appends="YES" id="A3s-Zg-bZl"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="fQl-aR-sz1">
+                                <rect key="frame" x="337" y="76" width="40" height="40"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" image="ic_common_setting_nor"/>
+                                <connections>
+                                    <action selector="onSettingsButtonTapped:" destination="HaY-dT-uF1" eventType="touchUpInside" id="iSH-vu-E5L"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6YL-PR-Eev"/>
+                        <color key="backgroundColor" name="GrayBackground"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="7yc-uJ-zp6"/>
+                    <connections>
+                        <outlet property="btnClose" destination="nHx-Pi-JqE" id="Rgg-e8-zDV"/>
+                        <outlet property="btnMode" destination="y9w-Xc-oyQ" id="jys-gP-AMv"/>
+                        <outlet property="btnSettings" destination="fQl-aR-sz1" id="FJ9-fh-Tvp"/>
+                        <outlet property="videoView" destination="rTD-ZX-mZR" id="qjV-PW-jP4"/>
+                        <segue destination="ETn-1A-eWy" kind="show" identifier="toMedia" id="MA1-hN-03i"/>
+                        <segue destination="4wY-VU-YRz" kind="show" identifier="toPreference" id="pHp-kT-clU"/>
+                        <segue destination="Spa-mJ-fEB" kind="show" identifier="toSettings" id="xGf-uo-pNZ"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="JdD-y2-rWU" sceneMemberID="firstResponder"/>
+                <tapGestureRecognizer id="EfB-ec-rv8">
+                    <connections>
+                        <action selector="onModeToggle:" destination="HaY-dT-uF1" id="DDg-IK-QTL"/>
+                    </connections>
+                </tapGestureRecognizer>
+            </objects>
+            <point key="canvasLocation" x="659" y="1069"/>
+        </scene>
+        <!--Media View Controller-->
+        <scene sceneID="8qK-nN-Ze0">
+            <objects>
+                <viewController id="ETn-1A-eWy" customClass="MediaViewController" customModule="SenaCamera" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="jXO-cz-pwQ">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="k4m-MH-lpb">
+                                <rect key="frame" x="16" y="76" width="40" height="40"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" image="ic_common_back_nor"/>
+                                <connections>
+                                    <action selector="onBack:" destination="ETn-1A-eWy" eventType="touchUpInside" id="X1G-if-q3f"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Media" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="T49-tK-MB8">
+                                <rect key="frame" x="129" y="76" width="135" height="40"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="mgX-SX-NSQ">
+                                <rect key="frame" x="272" y="76" width="105" height="40"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="16"/>
+                                <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" title="Select"/>
+                                <connections>
+                                    <action selector="onSelect:" destination="ETn-1A-eWy" eventType="touchUpInside" id="fmJ-Dd-NKp"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Vne-9J-xhn"/>
+                        <color key="backgroundColor" name="GrayBackground"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="j95-Cg-roc"/>
+                    <connections>
+                        <outlet property="btnBack" destination="k4m-MH-lpb" id="sWq-jc-nVU"/>
+                        <outlet property="btnSelect" destination="mgX-SX-NSQ" id="MZw-CZ-u5e"/>
+                        <outlet property="labelTitle" destination="T49-tK-MB8" id="6em-Ix-bIq"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="hlc-aj-T7A" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1895" y="182"/>
+        </scene>
+        <!--Play View Controller-->
+        <scene sceneID="JiB-aX-r1c">
+            <objects>
+                <viewController storyboardIdentifier="PlayViewController" id="FkB-cC-1zE" customClass="PlayViewController" customModule="SenaCamera" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="8sz-eO-0Td">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="Qwp-Tw-Hkx">
+                                <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" name="GrayBackground"/>
+                            </view>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Sut-xF-V4B">
+                                <rect key="frame" x="16" y="76" width="40" height="40"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" image="ic_common_back_nor"/>
+                                <connections>
+                                    <action selector="onBack:" destination="FkB-cC-1zE" eventType="touchUpInside" id="dSQ-IX-gZy"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="M7Z-ph-4CH">
+                                <rect key="frame" x="129" y="76" width="135" height="40"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="8w9-J6-OJN"/>
+                        <color key="backgroundColor" name="GrayBackground"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="b6C-ve-o0H"/>
+                    <connections>
+                        <outlet property="btnBack" destination="Sut-xF-V4B" id="H3x-aV-nfZ"/>
+                        <outlet property="labelHeader" destination="M7Z-ph-4CH" id="pjt-yB-KMk"/>
+                        <outlet property="mediaView" destination="Qwp-Tw-Hkx" id="MD6-Ie-Dfo"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="TjD-Ln-Pd5" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2696.9465648854962" y="181.69014084507043"/>
+        </scene>
+        <!--Firmware Update View Controller-->
+        <scene sceneID="RiX-iu-ohl">
+            <objects>
+                <viewController storyboardIdentifier="FirmwareUpdateViewController" id="znG-r4-3fT" customClass="FirmwareUpdateViewController" customModule="SenaCamera" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="9cZ-Vu-hO0">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="1Mw-xG-8xs">
+                                <rect key="frame" x="16" y="76" width="40" height="40"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" image="ic_common_back_nor"/>
+                                <connections>
+                                    <action selector="onBack:" destination="znG-r4-3fT" eventType="touchUpInside" id="5hO-HR-vds"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Firmware Update" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="cDw-9i-n7I">
+                                <rect key="frame" x="106" y="76" width="181" height="40"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="NXo-0e-Sgq"/>
+                        <color key="backgroundColor" name="GrayBackground"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="iC0-Ni-Y8Z"/>
+                    <connections>
+                        <outlet property="titleLabel" destination="cDw-9i-n7I" id="w9z-rc-mJn"/>
+                        <segue destination="zfD-of-acZ" kind="show" identifier="toLanguageSetting" id="eW8-mx-TK1"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="f0Y-op-5o3" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3066" y="-540"/>
+        </scene>
+        <!--Selection View Controller-->
+        <scene sceneID="1SS-TN-Lnw">
+            <objects>
+                <viewController storyboardIdentifier="SelectionViewController" id="zfD-of-acZ" customClass="SelectionViewController" customModule="SenaCamera" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="mb8-8M-yPi">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Xd9-uV-x8b">
+                                <rect key="frame" x="16" y="76" width="40" height="40"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" image="ic_common_back_nor"/>
+                                <connections>
+                                    <action selector="onBack:" destination="zfD-of-acZ" eventType="touchUpInside" id="CzR-Qy-1Sl"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Language" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Iwb-OC-9RU">
+                                <rect key="frame" x="106" y="76" width="181" height="40"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="sIA-Gz-8Bl"/>
+                        <color key="backgroundColor" name="GrayBackground"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="pbU-2W-9yI"/>
+                    <connections>
+                        <outlet property="titleLabel" destination="Iwb-OC-9RU" id="iZj-a7-JIX"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="aUM-Vv-dJk" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3898" y="-540"/>
+        </scene>
+        <!--Clear Cache View Controller-->
+        <scene sceneID="BwC-AZ-7DH">
+            <objects>
+                <viewController storyboardIdentifier="ClearCacheViewController" id="rwg-Xv-LPK" customClass="ClearCacheViewController" customModule="SenaCamera" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="6bU-sh-1k5">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="zVf-Ou-1AG">
+                                <rect key="frame" x="16" y="76" width="40" height="40"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" image="ic_common_back_nor"/>
+                                <connections>
+                                    <action selector="onBack:" destination="rwg-Xv-LPK" eventType="touchUpInside" id="Dtp-im-lhC"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Clear Cache" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="wxD-PE-gIP">
+                                <rect key="frame" x="129" y="76" width="135" height="40"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="hba-Rx-wEk"/>
+                        <color key="backgroundColor" name="GrayBackground"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="YCY-ZD-RmY"/>
+                    <connections>
+                        <outlet property="titleLabel" destination="wxD-PE-gIP" id="pxK-Y8-IOB"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="TBR-4B-lvD" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="4040.4580152671756" y="-1246.4788732394368"/>
+        </scene>
+        <!--Help Guide View Controller-->
+        <scene sceneID="DSt-28-4zn">
+            <objects>
+                <viewController storyboardIdentifier="HelpGuideViewController" id="Pr0-lI-Pge" customClass="HelpGuideViewController" customModule="SenaCamera" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="HvC-NG-Wsd">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Y0N-bP-5WK">
+                                <rect key="frame" x="16" y="76" width="40" height="40"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" image="ic_common_back_nor"/>
+                                <connections>
+                                    <action selector="onBack:" destination="Pr0-lI-Pge" eventType="touchUpInside" id="5ki-yY-hue"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Help &amp; Guide" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="TYy-gS-pON">
+                                <rect key="frame" x="129" y="76" width="135" height="40"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="veW-CO-5IT"/>
+                        <color key="backgroundColor" name="GrayBackground"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="Kc5-gu-DM8"/>
+                    <connections>
+                        <outlet property="titleLabel" destination="TYy-gS-pON" id="1Yy-pS-W8e"/>
+                        <segue destination="NO8-Fy-jsI" kind="show" identifier="toPDF" id="h5g-qW-ptN"/>
+                        <segue destination="6jI-Oi-K4S" kind="show" identifier="toWebView" id="YIJ-RK-Sqy"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="OvG-wR-BlT" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3991.6030534351144" y="-1901.4084507042255"/>
+        </scene>
+        <!--Device Settings View Controller-->
+        <scene sceneID="WxF-4P-8Au">
+            <objects>
+                <viewController storyboardIdentifier="DeviceSettingsViewController" id="35t-wj-jNa" customClass="DeviceSettingsViewController" customModule="SenaCamera" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="cfI-tV-qb1">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="wob-yl-8hg">
+                                <rect key="frame" x="16" y="76" width="40" height="40"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" image="ic_common_back_nor"/>
+                                <connections>
+                                    <action selector="onBack:" destination="35t-wj-jNa" eventType="touchUpInside" id="mBQ-b0-Pif"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Device Settings" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="YWS-wL-y4d">
+                                <rect key="frame" x="114" y="76" width="165" height="40"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="thD-uA-YwV"/>
+                        <color key="backgroundColor" name="GrayBackground"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="jYR-ma-K8i"/>
+                    <connections>
+                        <outlet property="titleLabel" destination="YWS-wL-y4d" id="zhz-VU-2f0"/>
+                        <segue destination="zfD-of-acZ" kind="show" identifier="toSelection" id="yZB-Vf-sQ9"/>
+                        <segue destination="i4t-qg-ZRx" kind="show" identifier="toDeviceInfo" id="ejv-pV-ahn"/>
+                        <segue destination="wJF-MV-mHu" kind="show" identifier="toWiFi" id="6eO-Ic-hfe"/>
+                        <segue destination="v67-8O-rfO" kind="show" identifier="toSDCard" id="yXg-1S-h1m"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="e6p-IS-6Ts" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3063.3587786259541" y="-2585.211267605634"/>
+        </scene>
+        <!--Preference View Controller-->
+        <scene sceneID="sbC-ga-byb">
+            <objects>
+                <viewController storyboardIdentifier="PreferenceViewController" id="4wY-VU-YRz" customClass="PreferenceViewController" customModule="SenaCamera" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="3cF-wl-usx">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="vi3-DC-xXi">
+                                <rect key="frame" x="16" y="76" width="40" height="40"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" image="ic_common_back_nor"/>
+                                <connections>
+                                    <action selector="onBack:" destination="4wY-VU-YRz" eventType="touchUpInside" id="Gmq-sM-pcp"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Preference" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="4rE-YA-pDP">
+                                <rect key="frame" x="129" y="76" width="135" height="40"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="MWN-as-i99"/>
+                        <color key="backgroundColor" name="GrayBackground"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="tbs-Qz-pA6"/>
+                    <connections>
+                        <outlet property="titleLabel" destination="4rE-YA-pDP" id="rZX-wr-dSg"/>
+                        <segue destination="zfD-of-acZ" kind="show" identifier="toSelection" id="zii-8E-9ig"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="jgn-yt-rek" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-324" y="1068"/>
+        </scene>
+        <!--Wi Fi View Controller-->
+        <scene sceneID="8hV-yg-qGD">
+            <objects>
+                <viewController storyboardIdentifier="WiFiViewController" id="wJF-MV-mHu" customClass="WiFiViewController" customModule="SenaCamera" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="CUD-dj-c2Q">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="nhH-LX-I57">
+                                <rect key="frame" x="16" y="76" width="40" height="40"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" image="ic_common_back_nor"/>
+                                <connections>
+                                    <action selector="onBack:" destination="wJF-MV-mHu" eventType="touchUpInside" id="7aZ-Dj-igW"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Wi-Fi" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="xCa-1F-Xea">
+                                <rect key="frame" x="114" y="76" width="165" height="40"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="zCA-ys-pWO"/>
+                        <color key="backgroundColor" name="GrayBackground"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="1vA-1a-qfs"/>
+                    <connections>
+                        <outlet property="titleLabel" destination="xCa-1F-Xea" id="iRq-2Y-UMm"/>
+                        <segue destination="zfD-of-acZ" kind="show" identifier="toWiFiFrequency" id="lyC-Ib-uZK"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="xYn-Oq-eTB" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="4091" y="-3273"/>
+        </scene>
+        <!--Device Info View Controller-->
+        <scene sceneID="SQm-r7-1BM">
+            <objects>
+                <viewController storyboardIdentifier="DeviceInfoViewController" id="i4t-qg-ZRx" customClass="DeviceInfoViewController" customModule="SenaCamera" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="MA1-hu-s20">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="aSs-0Q-tvY">
+                                <rect key="frame" x="16" y="76" width="40" height="40"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" image="ic_common_back_nor"/>
+                                <connections>
+                                    <action selector="onBack:" destination="i4t-qg-ZRx" eventType="touchUpInside" id="uyo-4V-q5L"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Device Info" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="0o0-c5-6zr">
+                                <rect key="frame" x="114" y="76" width="165" height="40"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="kLk-SS-MS3"/>
+                        <color key="backgroundColor" name="GrayBackground"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="Tea-4L-hRf"/>
+                    <connections>
+                        <outlet property="titleLabel" destination="0o0-c5-6zr" id="YxG-JM-tJV"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="LF5-Bw-BcE" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="4091" y="-2585"/>
+        </scene>
+        <!--Card View Controller-->
+        <scene sceneID="izS-U3-4XQ">
+            <objects>
+                <viewController storyboardIdentifier="SDCardViewController" id="v67-8O-rfO" customClass="SDCardViewController" customModule="SenaCamera" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="Dc0-Nu-TZ5">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="s8f-VO-Pg5">
+                                <rect key="frame" x="16" y="76" width="40" height="40"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" image="ic_common_back_nor"/>
+                                <connections>
+                                    <action selector="onBack:" destination="v67-8O-rfO" eventType="touchUpInside" id="3Sw-XB-60Q"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="SD Card" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="QqW-mf-sgK">
+                                <rect key="frame" x="114" y="76" width="165" height="40"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="GXB-ah-1mK"/>
+                        <color key="backgroundColor" name="GrayBackground"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="keA-xd-7jv"/>
+                    <connections>
+                        <outlet property="titleLabel" destination="QqW-mf-sgK" id="SNM-WS-Dcg"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="2LC-lx-Juw" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="5017.5572519083971" y="-1901.4084507042255"/>
+        </scene>
+        <!--View Controller-->
+        <scene sceneID="Lza-O1-76X">
+            <objects>
+                <viewController storyboardIdentifier="PDFViewController" id="NO8-Fy-jsI" customClass="PDFViewController" customModule="SenaCamera" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="qtj-Xp-HKS">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="m0x-q9-Ndb">
+                                <rect key="frame" x="16" y="76" width="40" height="40"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" image="ic_common_back_nor"/>
+                                <connections>
+                                    <action selector="onBack:" destination="NO8-Fy-jsI" eventType="touchUpInside" id="EwI-qP-1xJ"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="User Guide" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="5Tk-Y4-m2Z">
+                                <rect key="frame" x="129" y="76" width="135" height="40"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="CeX-dG-D5X">
+                                <rect key="frame" x="337" y="76" width="40" height="40"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" image="ic_common_search_nor"/>
+                                <connections>
+                                    <action selector="onSearch:" destination="NO8-Fy-jsI" eventType="touchUpInside" id="diI-A5-in0"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="NPl-7U-i0L"/>
+                        <color key="backgroundColor" name="GrayBackground"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="32t-d5-nf2"/>
+                    <connections>
+                        <outlet property="backButton" destination="m0x-q9-Ndb" id="Wsd-lU-22M"/>
+                        <outlet property="searchButton" destination="CeX-dG-D5X" id="Ykb-m6-aKV"/>
+                        <outlet property="titleLabel" destination="5Tk-Y4-m2Z" id="3jI-vg-yBB"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="QhA-GP-j9S" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2820.6106870229005" y="-1901.4084507042255"/>
+        </scene>
+        <!--Privacy View Controller-->
+        <scene sceneID="YG2-Iq-tae">
+            <objects>
+                <viewController id="OyJ-OB-3UV" customClass="PrivacyViewController" customModule="SenaCamera" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="nqS-n0-niK">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="ym0-Sd-qAH"/>
+                        <color key="backgroundColor" name="GrayBackground"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="NmE-hh-dqL"/>
+                    <connections>
+                        <segue destination="f5d-AK-PYt" kind="presentation" identifier="toAllowApp" modalPresentationStyle="fullScreen" modalTransitionStyle="crossDissolve" id="4qr-c6-BIY"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="wN2-8k-HzT" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-3760" y="-790"/>
+        </scene>
+        <!--Allow App View Controller-->
+        <scene sceneID="3hd-xw-p6r">
+            <objects>
+                <viewController storyboardIdentifier="AppAllowVC" id="f5d-AK-PYt" customClass="AllowAppViewController" customModule="SenaCamera" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="7VH-fk-WKo">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="35S-zS-O3X"/>
+                        <color key="backgroundColor" name="GrayBackground"/>
+                    </view>
+                    <connections>
+                        <segue destination="b5T-8E-NPt" kind="presentation" identifier="toConnecting" modalPresentationStyle="fullScreen" modalTransitionStyle="crossDissolve" id="JRu-VG-rLm"/>
+                        <segue destination="nm5-ry-z06" kind="presentation" identifier="toMain" modalPresentationStyle="fullScreen" modalTransitionStyle="crossDissolve" id="cVG-hr-30u"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="fbM-v0-aRT" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-2731" y="-790"/>
+        </scene>
+        <!--Connecting View Controller-->
+        <scene sceneID="i9V-Pw-yYZ">
+            <objects>
+                <viewController storyboardIdentifier="ConnectingVC" id="v2z-9O-bYJ" customClass="ConnectingViewController" customModule="SenaCamera" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="oNx-uR-Kze">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="cPD-kS-msE"/>
+                        <color key="backgroundColor" name="GrayBackground"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="DE3-Xe-lhy"/>
+                    <connections>
+                        <segue destination="A0k-Bb-wCF" kind="presentation" identifier="toSearchingDevice" modalPresentationStyle="fullScreen" modalTransitionStyle="crossDissolve" id="9uF-lQ-lqR"/>
+                        <segue destination="vJ5-p4-e3s" kind="presentation" identifier="toForgotPassword" modalPresentationStyle="fullScreen" modalTransitionStyle="crossDissolve" id="Dtf-VD-GBp"/>
+                        <segue destination="rla-Wu-wGO" kind="show" identifier="toHowToConnect1" id="B2p-wg-yUS"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="3z3-T8-x31" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-1805.3435114503816" y="-1679.5774647887324"/>
+        </scene>
+        <!--Searching Device View Controller-->
+        <scene sceneID="pGJ-BR-5e9">
+            <objects>
+                <viewController id="A0k-Bb-wCF" customClass="SearchingDeviceViewController" customModule="SenaCamera" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="f0C-2v-QCF">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="3JM-mM-FSC"/>
+                        <color key="backgroundColor" name="GrayBackground"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="9RT-e4-NEE"/>
+                    <connections>
+                        <segue destination="tNz-GM-edm" kind="presentation" identifier="toSetDevice" modalPresentationStyle="fullScreen" modalTransitionStyle="crossDissolve" id="dRy-29-dBx"/>
+                        <segue destination="vJ5-p4-e3s" kind="presentation" identifier="toForgotPassword" modalPresentationStyle="fullScreen" modalTransitionStyle="crossDissolve" id="QPI-pg-j9R"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="jIX-fy-59h" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-892.36641221374043" y="-1680.2816901408451"/>
+        </scene>
+        <!--Set Device View Controller-->
+        <scene sceneID="OTT-Mi-YPb">
+            <objects>
+                <viewController id="tNz-GM-edm" customClass="SetDeviceViewController" customModule="SenaCamera" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="gjB-5H-JHS">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="5y9-A3-4Eb"/>
+                        <color key="backgroundColor" name="GrayBackground"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="6FJ-pw-5Nc"/>
+                    <connections>
+                        <segue destination="CtD-Cs-6YM" kind="presentation" identifier="toSetPassword" modalPresentationStyle="fullScreen" modalTransitionStyle="crossDissolve" id="XmW-xA-jkh"/>
+                        <segue destination="ebl-En-uAW" kind="presentation" identifier="toChangePassword" modalPresentationStyle="fullScreen" modalTransitionStyle="crossDissolve" id="AqX-Vf-AUe"/>
+                        <segue destination="14S-lm-T2s" kind="presentation" identifier="toEditDeviceName" modalPresentationStyle="fullScreen" modalTransitionStyle="crossDissolve" id="wmB-p0-XTa"/>
+                        <segue destination="nm5-ry-z06" kind="presentation" identifier="toMain" modalPresentationStyle="fullScreen" modalTransitionStyle="crossDissolve" id="rNn-tr-ZTl"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="MPI-dY-To8" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-5.343511450381679" y="-1680.2816901408451"/>
+        </scene>
+        <!--Set Password View Controller-->
+        <scene sceneID="Anl-J5-izf">
+            <objects>
+                <viewController id="CtD-Cs-6YM" customClass="SetPasswordViewController" customModule="SenaCamera" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="RxF-Uc-gBi">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="gif-lh-8cv"/>
+                        <color key="backgroundColor" name="GrayBackground"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="io4-MK-TbG"/>
+                    <connections>
+                        <segue destination="nm5-ry-z06" kind="presentation" identifier="toMain" modalPresentationStyle="fullScreen" modalTransitionStyle="crossDissolve" id="fPc-cB-lBO"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="CIP-8P-GZx" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="834.35114503816794" y="-1680.2816901408451"/>
+        </scene>
+        <!--Forgot Password View Controller-->
+        <scene sceneID="Cd7-wL-rdV">
+            <objects>
+                <viewController id="vJ5-p4-e3s" customClass="ForgotPasswordViewController" customModule="SenaCamera" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="VmR-hB-MGn">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="ZK9-Dp-yj5"/>
+                        <color key="backgroundColor" name="GrayBackground"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="hlh-tL-pBZ"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="ITt-Ae-F9b" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-1819" y="-963"/>
+        </scene>
+        <!--Change Password View Controller-->
+        <scene sceneID="42c-2U-RG3">
+            <objects>
+                <viewController id="ebl-En-uAW" customClass="ChangePasswordViewController" customModule="SenaCamera" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="MtA-rk-ZS6">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="TIl-lI-XBP"/>
+                        <color key="backgroundColor" name="GrayBackground"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="0kI-Qz-15z"/>
+                    <connections>
+                        <segue destination="nm5-ry-z06" kind="presentation" identifier="toMain" modalPresentationStyle="fullScreen" modalTransitionStyle="crossDissolve" id="5hq-yt-qLK"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="jdY-Bn-T7s" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-92" y="-2415"/>
+        </scene>
+        <!--Edit Device Name View Controller-->
+        <scene sceneID="uB5-bk-Cqo">
+            <objects>
+                <viewController id="14S-lm-T2s" customClass="EditDeviceNameViewController" customModule="SenaCamera" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="1CK-Ef-H7p">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="6Qa-1h-cTl"/>
+                        <color key="backgroundColor" name="GrayBackground"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="8gb-I1-DLX"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="AEI-Pe-QwF" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-1033" y="-2415"/>
+        </scene>
+        <!--How To Connect1 View Controller-->
+        <scene sceneID="Dbc-Qd-cy9">
+            <objects>
+                <viewController id="rla-Wu-wGO" customClass="HowToConnect1ViewController" customModule="SenaCamera" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="RGV-7e-4pl">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="lRZ-b2-lFM"/>
+                        <color key="backgroundColor" name="GrayBackground"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="JmZ-vH-XBU"/>
+                    <connections>
+                        <segue destination="b2K-C0-J8e" kind="show" identifier="toHowToConnect2" id="OMf-RQ-iU1"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="IWB-Hn-6sn" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-3665" y="-2403"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="ADU-By-LuD">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="b5T-8E-NPt" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="LhO-md-L0M">
+                        <rect key="frame" x="0.0" y="59" width="393" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="v2z-9O-bYJ" kind="relationship" relationship="rootViewController" id="NKR-Gw-36D"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="qsc-VF-5Cb" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-2732.06106870229" y="-1679.5774647887324"/>
+        </scene>
+        <!--How To Connect2 View Controller-->
+        <scene sceneID="yhJ-dE-xcb">
+            <objects>
+                <viewController id="b2K-C0-J8e" customClass="HowToConnect2ViewController" customModule="SenaCamera" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="25c-j7-cM3">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="S37-cw-54y"/>
+                        <color key="backgroundColor" name="GrayBackground"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="jGr-Gh-DXJ"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="k8G-GQ-pd1" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-2674" y="-2404"/>
+        </scene>
+        <!--Web View Controller-->
+        <scene sceneID="bwX-Or-0Ut">
+            <objects>
+                <viewController storyboardIdentifier="WebViewController" id="6jI-Oi-K4S" customClass="WebViewController" customModule="SenaCamera" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="f6E-AR-xbR">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="DmZ-uH-Fui">
+                                <rect key="frame" x="16" y="76" width="40" height="40"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" image="ic_common_back_nor"/>
+                                <connections>
+                                    <action selector="onBack:" destination="6jI-Oi-K4S" eventType="touchUpInside" id="gJc-Dr-aQJ"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="u4d-C5-VBo">
+                                <rect key="frame" x="129" y="76" width="135" height="40"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" widthSizable="YES" flexibleMaxX="YES" flexibleMinY="YES" heightSizable="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="ayf-VM-pS7"/>
+                        <color key="backgroundColor" name="GrayBackground"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="jat-q7-pTn"/>
+                    <connections>
+                        <outlet property="backButton" destination="DmZ-uH-Fui" id="mye-pd-Bol"/>
+                        <outlet property="titleLabel" destination="u4d-C5-VBo" id="N5H-DE-wu8"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="71V-Jf-UY4" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1894" y="-1901"/>
+        </scene>
+    </scenes>
+    <inferredMetricsTieBreakers>
+        <segue reference="JRu-VG-rLm"/>
+        <segue reference="iXh-8N-772"/>
+        <segue reference="QPI-pg-j9R"/>
+        <segue reference="Oef-HO-cfC"/>
+        <segue reference="h5g-qW-ptN"/>
+        <segue reference="ju5-IF-e2F"/>
+        <segue reference="yZB-Vf-sQ9"/>
+        <segue reference="69b-sn-6uV"/>
+        <segue reference="Rmi-Az-lBe"/>
+        <segue reference="yzQ-ke-AN5"/>
+        <segue reference="cVG-hr-30u"/>
+    </inferredMetricsTieBreakers>
+    <resources>
+        <image name="ic_common_back_nor" width="40" height="40"/>
+        <image name="ic_common_close_nor" width="40" height="40"/>
+        <image name="ic_common_list_nor" width="40" height="40"/>
+        <image name="ic_common_sdcard" width="32" height="32"/>
+        <image name="ic_common_search_nor" width="40" height="40"/>
+        <image name="ic_common_setting_nor" width="40" height="40"/>
+        <image name="ic_home_battery100" width="32" height="32"/>
+        <image name="ic_home_disconnected" width="24" height="24"/>
+        <image name="ic_home_media_nor" width="56" height="56"/>
+        <image name="ic_home_parameters_nor" width="56" height="56"/>
+        <image name="ic_preview_mode_toggle_photo_default" width="144" height="40"/>
+        <image name="img_device_prism2" width="130" height="130"/>
+        <namedColor name="Gray100">
+            <color red="0.80000000000000004" green="0.80000000000000004" blue="0.80000000000000004" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Gray850">
+            <color red="0.10196078431372549" green="0.10196078431372549" blue="0.10196078431372549" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Gray900">
+            <color red="0.062745098039215685" green="0.062745098039215685" blue="0.062745098039215685" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="GrayBackground">
+            <color red="0.078431372549019607" green="0.078431372549019607" blue="0.078431372549019607" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="PrimaryDefault">
+            <color red="0.90588235294117647" green="0.99607843137254903" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>
